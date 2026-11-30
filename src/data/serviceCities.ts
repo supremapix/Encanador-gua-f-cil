@@ -2,6 +2,23 @@ import { ServiceCityData } from '../types';
 
 export const SERVICE_CITIES: ServiceCityData[] = [
   {
+    name: "Piraquara",
+    slug: "piraquara",
+    type: "city",
+    distanceNote: "Confira a rota pelo endereço e pelo bairro informado.",
+    nearbyCities: ["Pinhais", "Quatro Barras", "São José dos Pinhais"],
+    title: "Encanador e desentupidora em Piraquara | Água Fácil",
+    description: "Encanador e desentupimento em Piraquara, PR. Veja o que informar sobre vazamento, refluxo e endereço no Centro, Guarituba ou Vila Juliana.",
+    intro: "Se você procura encanador em Piraquara, comece pela diferença entre o ponto que não escoa e o ponto de onde a água está saindo. Uma pia lenta isolada pode pedir uma avaliação diferente daquela indicada quando ralo e vaso apresentam refluxo. Já uma conta de água maior sem mudança de consumo é motivo para verificar se há perda de água, e não para solicitar desentupimento por padrão.",
+    highlights: ["No Guarituba, diferencie o nome da localidade de Guarituba Pequena ao enviar o CEP.", "Em condomínio, informe se o defeito afeta só seu imóvel ou também áreas comuns.", "Para consultar disponibilidade, envie bairro, rua, número e o que acontece quando o ponto é usado."],
+    faq: [
+      { question: "Como pedir atendimento no Guarituba ou na Vila Juliana?", answer: "Envie o endereço completo em Piraquara e o nome usado no bairro. Informe se o problema afeta um ou vários pontos. A equipe confirma a rota e a disponibilidade antes da visita." },
+      { question: "Conta de água alta ou ralo transbordando: qual serviço pedir?", answer: "Conta alta sem mudança de consumo pode indicar perda de água; ralo transbordando pode indicar obstrução. Explique os sintomas no contato para orientar a avaliação, sem fechar o diagnóstico por mensagem." }
+    ],
+    geoContext: "Centro, Guarituba, Guarituba Pequena e Vila Juliana são referências de endereço em Piraquara. Inclua CEP e rua, pois nomes semelhantes também aparecem em outros municípios. Atendimento por deslocamento, sem filial indicada na cidade.",
+    indexable: true
+  },
+  {
     name: "São José dos Pinhais",
     slug: "sao-jose-dos-pinhais",
     type: "city",

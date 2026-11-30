@@ -22,6 +22,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 import { PLUMBING_SERVICES } from './data/services';
 import { CURITIBA_NEIGHBORHOODS } from './data/curitibaNeighborhoods';
 import { POPULAR_AREAS } from './data/popularAreas';
+import { METRO_NEIGHBORHOODS } from './data/metroNeighborhoods';
 import { SERVICE_CITIES } from './data/serviceCities';
 import { LocalityGuide } from './pages/LocalityGuide';
 import { COMPANY_DATA } from './data/company';
@@ -243,7 +244,14 @@ export const App: React.FC<{initialPath?: string; helmetContext?: object}> = ({i
 
     // Cidade Detail Route Match (/cidade/:slug)
     if (path.startsWith('/cidade/')) {
+      const metro = METRO_NEIGHBORHOODS.find((entry) => entry.path === path);
+      if (metro) return <LocationPage name={metro.name} slug={metro.slug} locationType="bairro-metropolitano"
+        officialName={`${metro.name}, ${metro.city} - PR`} regionOrParent={metro.city}
+        title={metro.title} description={metro.description} intro={metro.intro} geoContext={metro.geoContext}
+        highlights={metro.highlights} nearbyAreas={[]} faq={metro.faq} canonical={`${COMPANY_DATA.baseUrl}${metro.path}`}
+        parentLink={{label: metro.city, href: `/cidade/${metro.citySlug}`}} sourceUrl={metro.sourceUrl} />;
       const citySlug = path.replace('/cidade/', '');
+      if (citySlug.includes('/')) return <NotFoundPage />;
       const candidate = normalize(citySlug);
       const matchedCity = SERVICE_CITIES.find((c) => {
         const cSlug = normalize(c.slug);
@@ -264,6 +272,8 @@ export const App: React.FC<{initialPath?: string; helmetContext?: object}> = ({i
             geoContext={matchedCity.geoContext}
             highlights={matchedCity.highlights}
             nearbyAreas={matchedCity.nearbyCities}
+            neighborhoodLinks={METRO_NEIGHBORHOODS.filter((entry) => entry.citySlug === matchedCity.slug).map((entry) => ({ label: entry.name, href: entry.path }))}
+            sourceUrl={matchedCity.slug === 'piraquara' ? 'https://www.piraquara.pr.gov.br/storage/content/publicacoes/plano-do-diretor/6396/arquivos/plano-do-diretor-20230731152054.pdf#page=163' : undefined}
             faq={matchedCity.faq}
             canonical={`${COMPANY_DATA.baseUrl}/cidade/${matchedCity.slug}`}
           />

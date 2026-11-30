@@ -1,4 +1,5 @@
 import { CURITIBA_NEIGHBORHOODS } from '../data/curitibaNeighborhoods';
+import { METRO_NEIGHBORHOODS } from '../data/metroNeighborhoods';
 import { SERVICE_CITIES } from '../data/serviceCities';
 import { POPULAR_AREAS } from '../data/popularAreas';
 import { PLUMBING_SERVICES } from '../data/services';
@@ -147,6 +148,10 @@ export function getAllIndexableRoutes(): RouteMeta[] {
   }
   routes.push({path: '/guia-de-localidades', title: 'Encanadores: bairros e referências de endereço | Água Fácil', description: 'Guia de bairros, nomes populares e referências de transporte para solicitar encanador em Curitiba e região. Fontes municipais e orientação para informar o endereço.', h1: 'Encanador: informe a localidade certa', canonical: `${BASE}/guia-de-localidades`, type: 'institutional'});
 
+  for (const entry of METRO_NEIGHBORHOODS) {
+    routes.push({path: entry.path, title: entry.title, description: entry.description,
+      h1: entry.title.split('|')[0].trim(), canonical: `${BASE}${entry.path}`, type: 'neighborhood_detail'});
+  }
   return routes;
 }
 

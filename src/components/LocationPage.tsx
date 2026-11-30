@@ -11,7 +11,7 @@ import { PLUMBING_SERVICES } from '../data/services';
 export interface LocationPageProps {
   name: string;
   slug: string;
-  locationType: 'bairro' | 'vila' | 'cidade';
+  locationType: 'bairro' | 'vila' | 'cidade' | 'bairro-metropolitano';
   officialName: string;
   regionOrParent: string;
   title: string;
@@ -22,6 +22,9 @@ export interface LocationPageProps {
   nearbyAreas: string[];
   faq: { question: string; answer: string }[];
   canonical: string;
+  parentLink?: { label: string; href: string };
+  neighborhoodLinks?: { label: string; href: string }[];
+  sourceUrl?: string;
 }
 
 export const LocationPage: React.FC<LocationPageProps> = ({
@@ -37,17 +40,21 @@ export const LocationPage: React.FC<LocationPageProps> = ({
   highlights,
   nearbyAreas,
   faq,
-  canonical
+  canonical,
+  parentLink,
+  neighborhoodLinks = [],
+  sourceUrl
 }) => {
   const typeLabel =
     locationType === 'bairro'
       ? 'Bairro Oficial de Curitiba'
       : locationType === 'vila'
       ? 'Vila / Região Popular de Curitiba'
-      : 'Município da Região Metropolitana';
+      : locationType === 'bairro-metropolitano' ? `Bairro de ${regionOrParent}` : 'Município da Região Metropolitana';
 
   const breadcrumbs = [
     { label: locationType === 'bairro' ? 'Bairros' : locationType === 'vila' ? 'Vilas & Regiões' : 'Cidades', href: locationType === 'bairro' ? '/bairros' : locationType === 'vila' ? '/regioes' : '/cidades' },
+    ...(parentLink ? [parentLink] : []),
     { label: name, href: canonical }
   ];
 
@@ -64,6 +71,7 @@ export const LocationPage: React.FC<LocationPageProps> = ({
         canonical={canonical}
         breadcrumbs={breadcrumbs}
         faqItems={faq}
+        localServiceArea={sourceUrl ? { name, type: locationType === 'cidade' ? 'City' : 'Place', city: parentLink?.label } : undefined}
       />
 
       <main className="min-h-screen bg-[#F2F4F7] text-slate-800 font-body py-8">
@@ -115,6 +123,11 @@ export const LocationPage: React.FC<LocationPageProps> = ({
             </div>
           </div>
 
+          {(sourceUrl || neighborhoodLinks.length > 0) && <section className="bg-white border border-slate-300 rounded-md p-6 space-y-3">
+            <h2 className="font-heading font-bold text-2xl text-[#0B2545]">{neighborhoodLinks.length ? `Bairros de ${name}` : 'Como localizar o imóvel'}</h2>
+            {neighborhoodLinks.length > 0 && <ul>{neighborhoodLinks.map((link) => <li key={link.href}><a className="underline" href={link.href}>Encanador e desentupidora no {link.label}</a></li>)}</ul>}
+            {sourceUrl && <p>Consulte a <a className="underline" href={sourceUrl} target="_blank" rel="noopener noreferrer">referência da Prefeitura</a> e informe o CEP ao pedir atendimento.</p>}
+          </section>}
           <LocalHelp name={name} slug={slug} locationType={locationType} regionOrParent={regionOrParent} />
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
             <div className="lg:col-span-2 space-y-8">
