@@ -123,6 +123,10 @@ ${PLUMBING_SERVICES.map(
 - [Bairros de Curitiba](${siteUrl}/bairros): Guia de bairros atendidos.
 - [Cidades Atendidas na RMC](${siteUrl}/cidades): Atendimento em São José dos Pinhais, Araucária, Pinhais, Colombo e mais.
 
+## Orientações por localidade
+- [Piraquara](${siteUrl}/cidade/piraquara): como informar o bairro, o endereço e os sinais de vazamento ou obstrução.
+- [Miringuava, São José dos Pinhais](${siteUrl}/cidade/sao-jose-dos-pinhais/miringuava): referência de endereço e consulta de disponibilidade por deslocamento, sem filial no bairro.
+
 ## Sitemap
 - [Sitemap XML](${siteUrl}/sitemap.xml): Arquivo do mapa do site com ${routes.length} URLs ativas com resposta 200.
 `;

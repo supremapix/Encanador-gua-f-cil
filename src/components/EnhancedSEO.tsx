@@ -12,6 +12,7 @@ interface EnhancedSEOProps {
   breadcrumbs?: ({ name: string; item: string } | { label: string; href: string })[];
   faqItems?: { question: string; answer: string }[];
   includeVideoSchema?: boolean;
+  localServiceArea?: { name: string; type: 'City' | 'Place'; city?: string };
 }
 
 export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
@@ -23,7 +24,8 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   noindex = false,
   breadcrumbs = [],
   faqItems = [],
-  includeVideoSchema = false
+  includeVideoSchema = false,
+  localServiceArea
 }) => {
   // Main Plumber & Drain Cleaning LocalBusiness schema
   const plumberSchema = {
@@ -67,6 +69,14 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
     ],
     "description": description
   };
+
+  const localService = localServiceArea ? {
+    '@context': 'https://schema.org', '@type': 'Service', '@id': `${canonical}#servico`, url: canonical,
+    name: title.split('|')[0].trim(), description, serviceType: ['Encanador', 'Desentupimento'],
+    provider: { '@id': `${COMPANY_DATA.baseUrl}/#organization` },
+    areaServed: { '@type': localServiceArea.type, name: localServiceArea.name,
+      ...(localServiceArea.city ? { containedInPlace: { '@type': 'City', name: localServiceArea.city } } : {}) }
+  } : null;
 
   // Breadcrumbs schema
   const breadcrumbSchema = breadcrumbs.length > 0 ? {
@@ -144,6 +154,8 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
       <script type="application/ld+json">
         {JSON.stringify(plumberSchema)}
       </script>
+
+      {localService && <script type="application/ld+json">{JSON.stringify(localService)}</script>}
 
       {breadcrumbSchema && (
         <script type="application/ld+json">
