@@ -73,6 +73,9 @@ export const Header: React.FC = () => {
           <a href="/cidades" className="hover:text-[#FFC107] transition-colors py-1 border-b-2 border-transparent hover:border-[#FFC107]">
             Cidades RMC
           </a>
+          <a href="/blog" className="hover:text-[#FFC107] transition-colors py-1 border-b-2 border-transparent hover:border-[#FFC107]">
+            Blog
+          </a>
           <a href="/duvidas" className="hover:text-[#FFC107] transition-colors py-1 border-b-2 border-transparent hover:border-[#FFC107]">
             Dúvidas
           </a>
@@ -129,6 +132,9 @@ export const Header: React.FC = () => {
             </a>
             <a href="/cidades" className="px-3 py-2 rounded-md hover:bg-[#1368AA]/30 hover:text-[#FFC107]">
               Cidades na RMC
+            </a>
+            <a href="/blog" className="px-3 py-2 rounded-md hover:bg-[#1368AA]/30 hover:text-[#FFC107]">
+              Blog e Guias
             </a>
             <a href="/duvidas" className="px-3 py-2 rounded-md hover:bg-[#1368AA]/30 hover:text-[#FFC107]">
               Dúvidas Frequentes

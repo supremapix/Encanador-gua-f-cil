@@ -149,6 +149,9 @@ export const Footer: React.FC = () => {
                 <a href="/cidade/colombo" className="hover:text-[#FFC107] transition-colors">Colombo</a>
               </li>
               <li>
+                <a href="/blog" className="hover:text-[#FFC107] transition-colors">Blog e Guias</a>
+              </li>
+              <li>
                 <a href="/duvidas" className="hover:text-[#FFC107] transition-colors">Dúvidas Frequentes</a>
               </li>
               <li>

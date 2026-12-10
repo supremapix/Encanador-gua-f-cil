@@ -3,6 +3,7 @@ import { METRO_NEIGHBORHOODS } from '../data/metroNeighborhoods';
 import { SERVICE_CITIES } from '../data/serviceCities';
 import { POPULAR_AREAS } from '../data/popularAreas';
 import { PLUMBING_SERVICES } from '../data/services';
+import { BLOG_POSTS } from '../data/blog';
 
 export interface RouteMeta {
   path: string;
@@ -10,7 +11,7 @@ export interface RouteMeta {
   description: string;
   h1: string;
   canonical: string;
-  type: 'home' | 'service_index' | 'service_detail' | 'neighborhood_index' | 'neighborhood_detail' | 'region_index' | 'region_detail' | 'city_index' | 'city_detail' | 'institutional' | 'curitiba' | 'cic';
+  type: 'home' | 'blog_index' | 'blog_post' | 'service_index' | 'service_detail' | 'neighborhood_index' | 'neighborhood_detail' | 'region_index' | 'region_detail' | 'city_index' | 'city_detail' | 'institutional' | 'curitiba' | 'cic';
 }
 
 const BASE = "https://www.aguafacil.app.br";
@@ -147,6 +148,11 @@ export function getAllIndexableRoutes(): RouteMeta[] {
     }));
   }
   routes.push({path: '/guia-de-localidades', title: 'Encanadores: bairros e referências de endereço | Água Fácil', description: 'Guia de bairros, nomes populares e referências de transporte para solicitar encanador em Curitiba e região. Fontes municipais e orientação para informar o endereço.', h1: 'Encanador: informe a localidade certa', canonical: `${BASE}/guia-de-localidades`, type: 'institutional'});
+
+  routes.push({path: '/blog', title: 'Blog de Desentupimento e Encanador em Curitiba | Água Fácil', description: 'Guias práticos da Água Fácil sobre desentupimento, vazamentos e encanador em Curitiba e Região Metropolitana.', h1: 'Blog da Água Fácil Desentupidora', canonical: `${BASE}/blog`, type: 'blog_index'});
+  for (const post of BLOG_POSTS) {
+    routes.push({path: `/blog/${post.slug}`, title: post.title, description: post.description, h1: post.h1, canonical: `${BASE}/blog/${post.slug}`, type: 'blog_post'});
+  }
 
   for (const entry of METRO_NEIGHBORHOODS) {
     routes.push({path: entry.path, title: entry.title, description: entry.description,

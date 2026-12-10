@@ -25,6 +25,9 @@ import { POPULAR_AREAS } from './data/popularAreas';
 import { METRO_NEIGHBORHOODS } from './data/metroNeighborhoods';
 import { SERVICE_CITIES } from './data/serviceCities';
 import { LocalityGuide } from './pages/LocalityGuide';
+import { BlogIndexPage } from './pages/BlogIndex';
+import { BlogPostPage } from './pages/BlogPost';
+import { BLOG_POSTS } from './data/blog';
 import { COMPANY_DATA } from './data/company';
 
 export const App: React.FC<{initialPath?: string; helmetContext?: object}> = ({initialPath, helmetContext}) => {
@@ -198,6 +201,11 @@ export const App: React.FC<{initialPath?: string; helmetContext?: object}> = ({i
     if (path === '/politica-de-privacidade') return <PrivacyPolicyPage />;
     if (path === '/termos-de-uso') return <TermsPage />;
     if (path === '/sitemap') return <SitemapHtmlPage />;
+    if (path === '/blog') return <BlogIndexPage />;
+    if (path.startsWith('/blog/')) {
+      const post = BLOG_POSTS.find((p) => p.slug === path.replace('/blog/', ''));
+      if (post) return <BlogPostPage post={post} />;
+    }
 
     // Service Detail Route Match (/servicos/:slug)
     if (path.startsWith('/servicos/')) {

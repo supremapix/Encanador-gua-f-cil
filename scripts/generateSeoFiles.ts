@@ -3,6 +3,7 @@ import path from 'path';
 import { getAllIndexableRoutes } from '../src/config/indexableRoutes';
 import { COMPANY_DATA } from '../src/data/company';
 import { PLUMBING_SERVICES } from '../src/data/services';
+import { BLOG_POSTS } from '../src/data/blog';
 
 const PUBLIC_DIR = path.join(process.cwd(), 'public');
 
@@ -53,6 +54,10 @@ function getPriority(type: string): string {
     case 'cic':
     case 'service_index':
       return '0.9';
+    case 'blog_index':
+      return '0.8';
+    case 'blog_post':
+      return '0.7';
     case 'service_detail':
     case 'neighborhood_index':
     case 'region_index':
@@ -75,6 +80,8 @@ function getChangeFreq(type: string): string {
       return 'daily';
     case 'service_index':
     case 'service_detail':
+    case 'blog_index':
+    case 'blog_post':
       return 'weekly';
     default:
       return 'monthly';
@@ -126,6 +133,10 @@ ${PLUMBING_SERVICES.map(
 ## Orientações por localidade
 - [Piraquara](${siteUrl}/cidade/piraquara): como informar o bairro, o endereço e os sinais de vazamento ou obstrução.
 - [Miringuava, São José dos Pinhais](${siteUrl}/cidade/sao-jose-dos-pinhais/miringuava): referência de endereço e consulta de disponibilidade por deslocamento, sem filial no bairro.
+
+## Blog e guias
+- [Blog da Água Fácil](${siteUrl}/blog): Guias de desentupimento e encanador em Curitiba.
+${BLOG_POSTS.map((p) => `- [${p.h1}](${siteUrl}/blog/${p.slug}): ${p.description}`).join('\n')}
 
 ## Sitemap
 - [Sitemap XML](${siteUrl}/sitemap.xml): Arquivo do mapa do site com ${routes.length} URLs ativas com resposta 200.
