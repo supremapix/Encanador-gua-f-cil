@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -195,6 +195,189 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Desentupimento de pia', href: '/servicos/desentupimento-de-pia' },
       { label: 'Limpeza de caixa de gordura', href: '/servicos/desentupimento-caixa-de-gordura' },
       { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Dúvidas frequentes', href: '/duvidas' },
+    ],
+  },
+  {
+    slug: 'desentupidora-24h-em-curitiba',
+    title: 'Desentupidora 24h em Curitiba (Plantão Sob Consulta) | Água Fácil',
+    h1: 'Desentupidora 24h em Curitiba: plantão sob consulta',
+    description: 'Esgoto retornando ou vaso transbordando fora do horário comercial em Curitiba? A Água Fácil trabalha com plantão sob consulta, sede na CIC e WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-10',
+    image: desentupidora24hImage,
+    imageAlt: 'Técnico desentupindo caixa de inspeção com máquina elétrica durante atendimento noturno em Curitiba',
+    intro: [
+      'Entupimento grave raramente espera o horário comercial: é o esgoto que retorna pelo ralo do banheiro à noite, o vaso que transborda no domingo ou a caixa de gordura que vaza antes de abrir o comércio. É nessas horas que a busca por "desentupidora 24h em Curitiba" aparece — e vale entender como o plantão funciona de verdade.',
+      'A Água Fácil Desentupidora atende de segunda a sábado e mantém plantões sob consulta, inclusive atendimento 24 horas sob consulta, conforme a disponibilidade da equipe e a urgência do caso. A sede fica na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), e o contato direto é pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194.',
+    ],
+    sections: [
+      {
+        heading: 'O que fazer enquanto a equipe não chega',
+        paragraphs: [
+          'Pare de usar os pontos ligados à rede afetada: não dê descarga, não ligue a máquina de lavar e não despeje água na pia, porque cada litro a mais volta pelo ponto mais baixo, geralmente o ralo do banheiro. Se houver vazamento de água limpa junto, feche o registro geral do imóvel, próximo ao relógio da Sanepar ou na entrada do banheiro/cozinha.',
+          'Em apartamento, avise a portaria ou o síndico se o retorno atingir áreas comuns ou o vizinho de baixo, e fotografe o problema. Foto ou vídeo enviado pelo WhatsApp ajuda a equipe a diferenciar entupimento de ramal interno, de coluna do prédio ou de rede externa antes mesmo de sair da sede.',
+        ],
+      },
+      {
+        heading: 'Urgências de desentupimento atendidas no plantão',
+        paragraphs: ['O plantão cobre as obstruções que não podem esperar o próximo dia útil, em residências, comércios e condomínios:'],
+        bullets: [
+          'Esgoto retornando por ralos, vasos e caixas de inspeção',
+          'Vaso sanitário transbordando ou totalmente obstruído',
+          'Pia de cozinha e área de serviço com água parada e cheiro forte',
+          'Caixa de gordura vazando ou com retorno para a cozinha',
+          'Rede de esgoto externa e ramais obstruídos por raízes ou resíduos',
+          'Ralos de quintal e sacada alagando em dia de chuva',
+        ],
+      },
+      {
+        heading: 'Como o serviço é feito, sem quebrar azulejos',
+        paragraphs: [
+          'O desentupimento é mecânico, com máquinas elétricas industriais K-50 e K-500 com ponteiras adequadas ao diâmetro do tubo e, quando o caso pede, hidrojateamento de alta pressão. Na maioria dos serviços não é preciso quebrar piso, parede ou azulejo.',
+          'Antes de executar, a equipe informa o valor e o procedimento, definidos pela gravidade da obstrução, pelo diâmetro da tubulação e pela máquina necessária. O pagamento é feito após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Área atendida e como agilizar o plantão',
+        paragraphs: [
+          'A base na CIC facilita o deslocamento para a zona oeste e sul da capital — no Pinheirinho, no Portão, no Novo Mundo, no Sítio Cercado, no Tatuquara e no Fazendinha, por exemplo — e o atendimento alcança os 75 bairros de Curitiba e cidades da Região Metropolitana, como São José dos Pinhais, Araucária e Colombo, mediante consulta.',
+          'Para agilizar, envie no WhatsApp: endereço completo com referência, foto ou vídeo do retorno, desde quando o problema começou e se outros pontos da casa também estão afetados. Com isso, a equipe confirma a disponibilidade do plantão e já sai com o equipamento certo.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A desentupidora atende realmente 24 horas?', answer: 'A Água Fácil atende de segunda a sábado e com plantões sob consulta, incluindo atendimento 24 horas sob consulta conforme a disponibilidade da equipe e a urgência. Confirme pelo WhatsApp (41) 98517-1966.' },
+      { question: 'O esgoto está voltando pelo ralo. O que faço primeiro?', answer: 'Pare de usar descarga, máquina de lavar e pias ligadas à mesma rede, fotografe o retorno e chame a equipe pelo WhatsApp (41) 98517-1966 informando o bairro. Isso evita que o alagamento aumente até a chegada do técnico.' },
+      { question: 'Precisa quebrar o piso para desentupir à noite?', answer: 'Na maioria dos casos, não. O desentupimento é mecânico, com máquinas K-50 e K-500 e ponteiras adequadas, justamente para desobstruir sem quebrar azulejos.' },
+      { question: 'Como o preço do plantão é definido?', answer: 'Pela gravidade da obstrução, pelo diâmetro da tubulação e pela máquina necessária. O valor e o procedimento são informados antes do serviço, e o pagamento ocorre após a conclusão e validação no local, por PIX ou cartão.' },
+    ],
+    related: [
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Encanador 24h em Curitiba', href: '/blog/encanador-24h-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Contato e orçamento', href: '/contato' },
+    ],
+  },
+  {
+    slug: 'encanador-perto-de-mim-em-curitiba',
+    title: 'Encanador Perto de Mim em Curitiba | Água Fácil na CIC',
+    h1: 'Encanador perto de mim em Curitiba',
+    description: 'Procurando encanador perto de você em Curitiba? A Água Fácil sai da sede na CIC (Rua Luiz Maltaca, 36) e atende os 75 bairros e a RMC. WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-10',
+    image: encanadorPertoImage,
+    imageAlt: 'Encanador chegando com caixa de ferramentas em casa de bairro residencial de Curitiba',
+    intro: [
+      'Torneira pingando, registro duro, descarga que não para de correr ou mancha de umidade nova na parede: quando o problema é hidráulico, a busca costuma ser "encanador perto de mim". Mais importante que a distância no mapa é a empresa ter sede na cidade, equipe identificável e orçamento claro antes do serviço.',
+      'A Água Fácil tem sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba, e atende os 75 bairros oficiais da capital e municípios da Região Metropolitana, como São José dos Pinhais, Pinhais, Araucária e Colombo, mediante consulta de disponibilidade. O contato é pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos',
+        paragraphs: ['Além do desentupimento, a equipe faz os reparos hidráulicos do dia a dia residencial, comercial e predial:'],
+        bullets: [
+          'Conserto de vazamentos em tubulações, torneiras e registros',
+          'Troca e manutenção de torneiras, registros de gaveta e de pressão',
+          'Reparo de válvulas Hydra, caixas de descarga e boias',
+          'Substituição de canos quebrados e instalação de louças e metais',
+          'Inspeção para localizar a origem de vazamento e umidade',
+          'Manutenção preventiva em condomínios e comércios',
+        ],
+      },
+      {
+        heading: 'Por que a sede na CIC ajuda quem procura perto de si',
+        paragraphs: [
+          'A CIC fica na zona oeste de Curitiba, com saída rápida para bairros como no Pinheirinho, no Portão, no Novo Mundo, no Fazendinha, no Campo Comprido e no Santa Felicidade, além das vilas da própria Cidade Industrial. Para os demais bairros — no Centro, no Batel, no Água Verde, no Boqueirão, no Cajuru, no Bacacheri e no Sítio Cercado, por exemplo — o deslocamento é combinado no orçamento, sem taxa oculta.',
+          'Antes da visita, a avaliação prévia pelo WhatsApp ajuda muito: envie foto do registro, da torneira ou da mancha de umidade e conte o que mudou — pressão que caiu, conta de água que subiu ou barulho na tubulação. Assim o encanador já leva as peças e ferramentas prováveis.',
+        ],
+      },
+      {
+        heading: 'Sinais de vazamento que não vale ignorar',
+        paragraphs: [
+          'Conta de água subindo sem mudança de consumo, relógio girando com tudo fechado, parede com bolha na pintura, piso sempre úmido e cheiro de mofo localizado são sinais clássicos de vazamento oculto. Quanto mais cedo a origem é localizada, menor o estrago no revestimento e na estrutura.',
+          'Se a água estiver saindo sem controle, feche o registro geral do imóvel — geralmente perto do relógio da Sanepar ou na entrada do banheiro/cozinha — e só então chame a equipe. Em apartamento, feche o registro do ambiente afetado e avise a portaria.',
+        ],
+      },
+      {
+        heading: 'Como pedir o encanador e como funciona o pagamento',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 informando nome, bairro ou cidade e a descrição do problema, com foto se for seguro. A equipe confirma a disponibilidade de horário — atendimento de segunda a sábado, com plantões sob consulta — e informa o valor e o procedimento antes de executar.',
+          'O pagamento é realizado após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito. Se o reparo puder esperar, a própria equipe orienta o agendamento em horário comercial.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'O encanador atende no meu bairro em Curitiba?', answer: 'Atende os 75 bairros oficiais de Curitiba, as vilas e loteamentos da CIC e municípios da Região Metropolitana, mediante consulta de disponibilidade. Informe seu bairro pelo WhatsApp (41) 98517-1966.' },
+      { question: 'Onde fica a sede da Água Fácil?', answer: 'Na Rua Luiz Maltaca, 36, CIC (Cidade Industrial), Curitiba - PR, CEP 81310-060. É dessa base que as equipes saem para os atendimentos.' },
+      { question: 'Vocês localizam vazamento oculto?', answer: 'Sim, a equipe faz inspeção para localizar a origem do vazamento a partir dos sinais do imóvel — umidade, pressão, conta de água e comportamento do relógio — e orienta o reparo mais adequado.' },
+      { question: 'Como pago pelo serviço de encanador?', answer: 'Após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito. O valor e o procedimento são informados antes da execução.' },
+    ],
+    related: [
+      { label: 'Caça vazamentos e reparos', href: '/servicos/reparo-vazamentos' },
+      { label: 'Troca de torneiras e registros', href: '/servicos/troca-torneiras-registros' },
+      { label: 'Encanador 24h em Curitiba', href: '/blog/encanador-24h-em-curitiba' },
+      { label: 'Bairros atendidos', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'vaso-sanitario-entupido-o-que-fazer',
+    title: 'Vaso Sanitário Entupido: o que Fazer e Quando Chamar Desentupidora',
+    h1: 'Vaso sanitário entupido: o que fazer',
+    description: 'Vaso entupido e água subindo? Veja o que tentar em casa com segurança, o que evitar e quando chamar a Água Fácil em Curitiba pelo WhatsApp (41) 98517-1966.',
+    category: 'Blog',
+    date: '2026-12-10',
+    image: vasoEntupidoImage,
+    imageAlt: 'Técnico desentupindo vaso sanitário com ferramenta profissional em banheiro residencial',
+    intro: [
+      'Poucas situações geram tanta urgência em casa quanto o vaso sanitário entupido com a água subindo. A boa notícia: boa parte dos casos simples se resolve com técnica e calma — e os casos que não se resolvem têm sinais claros de que o problema está mais adiante na tubulação.',
+      'Neste guia, a Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, explica o passo a passo seguro, os erros que pioram o entupimento e quando chamar atendimento profissional.',
+    ],
+    sections: [
+      {
+        heading: 'Primeiro: não dê descarga de novo',
+        paragraphs: [
+          'Se a água está alta na bacia, não acione a descarga outra vez: é assim que o vaso transborda e alaga o banheiro. Se o nível continuar subindo, feche o registro do vaso ou o registro geral do banheiro e retire o excesso de água com um balde ou caneca, usando luvas.',
+          'Observe o comportamento: a água desce devagar até o nível normal ou fica totalmente parada? Borbulha quando a pia ou o chuveiro é usado? Essas respostas já indicam se a obstrução está no próprio vaso ou na rede de esgoto do imóvel.',
+        ],
+      },
+      {
+        heading: 'O que tentar em casa, com segurança',
+        paragraphs: ['Com o nível da água sob controle, estas medidas resolvem os entupimentos simples, geralmente de papel higiênico em excesso:'],
+        bullets: [
+          'Use o desentupidor de borracha próprio para vaso, vedando bem a saída e fazendo movimentos firmes de vai e vem, sem força excessiva',
+          'Despeje um balde de água morna (não fervente) de uma vez, de certa altura, para criar pressão sobre a obstrução',
+          'Repita o desentupidor após a água morna, mantendo a bacia com água suficiente para vedar a borracha',
+          'Evite produtos químicos agressivos: podem danificar vedações, oferecem risco de queimadura e dificultam o trabalho do técnico',
+          'Nunca empurre objetos com cabo de vassoura ou arame improvisado: isso pode riscar e até trincar a louça',
+        ],
+      },
+      {
+        heading: 'Quando o problema não é só o vaso',
+        paragraphs: [
+          'Chame a desentupidora quando o vaso volta a entupir poucos dias depois, quando a água retorna pelo ralo do banheiro ao dar descarga, quando há borbulhas no vaso ao usar a pia ou a máquina de lavar, ou quando o cheiro de esgoto é persistente. Esses sinais apontam obstrução no ramal, na caixa de inspeção ou na rede principal.',
+          'Também é caso profissional quando caiu objeto sólido no vaso — brinquedo, escova, pote de cosmético. Tentar empurrar só fixa o objeto mais fundo; a retirada pede ferramenta adequada para não danificar a louça.',
+          'A Água Fácil faz o desentupimento mecânico com equipamentos apropriados ao vaso e à rede, sem danificar a louça e, na maioria dos casos, sem quebrar azulejos. O valor e o procedimento são informados antes do serviço, e o pagamento ocorre após a conclusão e validação no local, por PIX ou cartão.',
+        ],
+      },
+      {
+        heading: 'Como evitar o próximo entupimento',
+        paragraphs: [
+          'Não jogue no vaso lenços umedecidos, absorventes, fio dental, cotonetes nem restos de comida: eles não se desfazem como o papel higiênico e são a causa mais comum de obstrução recorrente. Mantenha uma lixeira com tampa ao lado do vaso para facilitar o hábito.',
+          'Se mesmo assim o vaso der sinais — descida lenta, nível de água diferente do normal, borbulha —, envie foto pelo WhatsApp (41) 98517-1966 informando seu bairro em Curitiba ou na Região Metropolitana. A equipe avalia, confirma a disponibilidade (segunda a sábado, plantões sob consulta) e orienta o próximo passo.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Desentupidor de borracha resolve vaso entupido?', answer: 'Resolve os casos simples, geralmente papel higiênico em excesso, desde que seja o modelo próprio para vaso e a borracha vede bem a saída. Se a água não desce ou o entupimento volta em poucos dias, o problema está na tubulação.' },
+      { question: 'Posso jogar água quente ou produto químico no vaso?', answer: 'Água morna em balde ajuda; água fervente pode trincar a louça. Produtos químicos agressivos não são recomendados: danificam vedações, oferecem risco de queimadura e dificultam o atendimento técnico.' },
+      { question: 'Caiu um objeto no vaso. E agora?', answer: 'Não dê descarga nem tente empurrar o objeto. Chame atendimento profissional para retirada com ferramenta adequada, sem danificar a louça, pelo WhatsApp (41) 98517-1966.' },
+      { question: 'Como peço o desentupimento do vaso em Curitiba?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando bairro e o comportamento da água. A Água Fácil atende os 75 bairros de Curitiba e a Região Metropolitana, com sede na Rua Luiz Maltaca, 36, na CIC.' },
+    ],
+    related: [
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Pia de cozinha entupida: o que fazer', href: '/blog/pia-de-cozinha-entupida-o-que-fazer' },
+      { label: 'Serviços de desentupimento', href: '/servicos' },
       { label: 'Dúvidas frequentes', href: '/duvidas' },
     ],
   },
