@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -379,6 +379,182 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Pia de cozinha entupida: o que fazer', href: '/blog/pia-de-cozinha-entupida-o-que-fazer' },
       { label: 'Serviços de desentupimento', href: '/servicos' },
       { label: 'Dúvidas frequentes', href: '/duvidas' },
+    ],
+  },
+  {
+    slug: 'limpeza-de-caixa-de-gordura-em-curitiba',
+    title: 'Limpeza de Caixa de Gordura em Curitiba | Água Fácil Desentupidora',
+    h1: 'Limpeza de caixa de gordura em Curitiba',
+    description: 'Caixa de gordura entupida ou com mau cheiro em Curitiba? A Água Fácil faz raspagem e desobstrução de entrada e saída, sede na CIC. WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-11',
+    image: caixaGorduraImage,
+    imageAlt: 'Técnico da Água Fácil raspando a gordura acumulada de caixa de gordura aberta em quintal de Curitiba',
+    intro: [
+      'A caixa de gordura é o ponto onde a gordura da pia da cozinha deveria ficar retida antes de seguir para a rede de esgoto. Quando ela enche, os sinais aparecem dentro de casa: pia descendo devagar, borbulha no ralo, cheiro forte perto da área externa e, nos casos mais graves, retorno de água suja pela pia ou pelo ralo do quintal.',
+      'A Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba, faz a limpeza da caixa de gordura com raspagem do material acumulado e desobstrução da entrada e da saída, atendendo os 75 bairros da capital e a Região Metropolitana mediante consulta de disponibilidade.',
+    ],
+    sections: [
+      {
+        heading: 'Sinais de que a caixa de gordura precisa de limpeza',
+        paragraphs: ['Nem sempre o problema é a pia: muitas vezes o sifão está limpo e a obstrução está na caixa, que funciona como um gargalo de toda a cozinha. Vale chamar avaliação quando você percebe:'],
+        bullets: [
+          'Pia da cozinha descendo devagar mesmo depois de limpar o sifão',
+          'Cheiro de gordura rançosa ou de esgoto perto da caixa ou da área de serviço',
+          'Água retornando pelo ralo do quintal ou pela pia em dias de uso intenso',
+          'Borbulhas na pia quando a máquina de lavar ou outro ponto é usado',
+          'Caixa sem limpeza há muito tempo, principalmente em casas com frituras frequentes, restaurantes, lanchonetes e condomínios',
+        ],
+      },
+      {
+        heading: 'Como é feita a limpeza profissional',
+        paragraphs: [
+          'O técnico abre a tampa, avalia o nível e a consistência da gordura acumulada e faz a raspagem completa das paredes e do fundo, retirando o material sólido. Em seguida, desobstrui a entrada (que vem da pia) e a saída (que vai para a rede de esgoto) com máquina desentupidora mecânica quando necessário, para a água voltar a fluir livremente.',
+          'A limpeza é mecânica, sem despejar produto químico na rede: soda cáustica e similares solidificam a gordura mais adiante na tubulação e podem transformar um entupimento simples em um problema maior, além do risco de queimadura.',
+        ],
+      },
+      {
+        heading: 'De quanto em quanto tempo limpar',
+        paragraphs: [
+          'A frequência depende do uso da cozinha: residências com fritura frequente, comércios de alimentação e condomínios acumulam gordura muito mais rápido do que uma casa de uso leve. O melhor termômetro é o comportamento da pia: se ela começou a descer devagar ou o cheiro apareceu, já passou da hora.',
+          'Para retardar o acúmulo, nunca despeje óleo de fritura na pia: guarde em garrafa e descarte em ponto de coleta. Restos de comida devem ir para o lixo, não para o ralo, mesmo com triturador.',
+        ],
+      },
+      {
+        heading: 'Como pedir a limpeza em Curitiba e na RMC',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 ou ligue na central (41) 3345-1194, informando o bairro — por exemplo, no Pinheirinho, no Portão, no Boqueirão, no Cajuru, no Sítio Cercado ou na CIC — ou a cidade da Região Metropolitana, como São José dos Pinhais, Pinhais, Araucária e Colombo. Se for seguro, envie foto da caixa e da pia para avaliação prévia.',
+          'O valor é definido pela situação encontrada (quantidade de gordura, acesso à caixa e necessidade de desobstrução da rede) e informado antes do serviço. O pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês limpam caixa de gordura de restaurante e condomínio?', answer: 'Sim. Residências, comércios de alimentação e condomínios em Curitiba e na Região Metropolitana, mediante consulta de disponibilidade pelo WhatsApp (41) 98517-1966. Informe o tipo de imóvel e o bairro para avaliação.' },
+      { question: 'Posso jogar soda cáustica na caixa de gordura?', answer: 'Não é recomendado. A soda pode solidificar a gordura mais adiante na tubulação, piorando o entupimento, e oferece risco de queimadura. A limpeza correta é mecânica, com raspagem e desobstrução.' },
+      { question: 'A limpeza inclui a desobstrução da saída para o esgoto?', answer: 'Sim, o serviço contempla raspagem da caixa e desobstrução de entrada e saída. Se a obstrução estiver na rede principal, o técnico avalia e informa o procedimento antes de executar.' },
+      { question: 'Como peço orçamento da limpeza em Curitiba?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando bairro e, se possível, enviando foto da caixa. A Água Fácil tem sede na Rua Luiz Maltaca, 36, na CIC, e atende os 75 bairros de Curitiba.' },
+    ],
+    related: [
+      { label: 'Pia de cozinha entupida: o que fazer', href: '/blog/pia-de-cozinha-entupida-o-que-fazer' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Serviços de desentupimento', href: '/servicos' },
+      { label: 'Bairros atendidos', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'quanto-custa-desentupidora-em-curitiba',
+    title: 'Quanto Custa Desentupidora em Curitiba? Como o Preço é Definido | Água Fácil',
+    h1: 'Quanto custa uma desentupidora em Curitiba?',
+    description: 'Entenda como o preço do desentupimento é definido em Curitiba: gravidade, diâmetro da tubulação e máquina necessária. Orçamento antes do serviço: (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-11',
+    image: orcamentoImage,
+    imageAlt: 'Técnico da Água Fácil avaliando a tubulação sob a pia e explicando o orçamento à moradora em Curitiba',
+    intro: [
+      '"Quanto custa desentupir?" é a pergunta mais comum de quem está com a pia, o vaso ou o ralo entupido — e a resposta honesta é: depende do que está obstruindo, onde está e de qual máquina será necessária. Desconfie de preço fechado por telefone sem nenhuma avaliação: é assim que surgem as surpresas na hora de pagar.',
+      'Na Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, o valor e o procedimento são informados antes do serviço, e o pagamento é feito só após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+    ],
+    sections: [
+      {
+        heading: 'O que define o preço do desentupimento',
+        paragraphs: ['Três fatores principais formam o orçamento de um desentupimento profissional:'],
+        bullets: [
+          'Gravidade da obstrução: papel higiênico em excesso no vaso é diferente de rede de esgoto tomada por raízes ou gordura solidificada',
+          'Diâmetro e acesso da tubulação: ramal de pia, ralo de banheiro, vaso sanitário e rede principal pedem ponteiras e máquinas diferentes',
+          'Máquina necessária: desentupidora elétrica K-50 para ramais menores, K-500 para redes maiores e hidrojateamento de alta pressão nos casos mais pesados',
+        ],
+      },
+      {
+        heading: 'Por que o orçamento sério começa com avaliação',
+        paragraphs: [
+          'Pelo WhatsApp (41) 98517-1966, você informa o bairro, descreve o problema e, se for seguro, envia foto ou vídeo: onde está entupido, desde quando, se a água retorna em outro ponto e se há cheiro de esgoto. Com isso, a equipe já estima o tipo de serviço e leva a máquina certa na primeira ida, evitando visita desnecessária.',
+          'No local, o técnico confirma o diagnóstico e informa o valor antes de começar. Se durante o serviço aparecer algo diferente do avaliado — por exemplo, obstrução na rede principal além do ponto visível —, o novo procedimento também é informado antes de ser executado.',
+        ],
+      },
+      {
+        heading: 'O que encarece (e o que você pode evitar)',
+        paragraphs: [
+          'Produtos químicos agressivos despejados antes da visita dificultam o atendimento e podem danificar vedações. Objetos empurrados para dentro da tubulação — fio, arame, cabo de vassoura — costumam transformar um serviço simples em retirada complexa. E esperar a rede transbordar geralmente significa mais sujeira, mais tempo de máquina e, às vezes, mais pontos para desobstruir.',
+          'Chamar cedo, quando a água só desce devagar ou borbulha, costuma ser o cenário mais simples e econômico de resolver.',
+        ],
+      },
+      {
+        heading: 'Como pedir orçamento sem compromisso',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 ou ligue na central (41) 3345-1194. A Água Fácil atende os 75 bairros de Curitiba — do Centro ao Pinheirinho, do Batel ao Sítio Cercado, do Água Verde ao Cajuru — e municípios da Região Metropolitana, como São José dos Pinhais, Pinhais, Araucária e Colombo, mediante consulta de disponibilidade.',
+          'Horário de atendimento: segunda a sábado, com plantões sob consulta para urgências fora do horário comercial. Informe nome, bairro ou cidade e o problema para receber a avaliação.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês passam preço fechado por telefone?', answer: 'O valor depende da gravidade da obstrução, do diâmetro da tubulação e da máquina necessária. Pelo WhatsApp (41) 98517-1966 a equipe faz uma avaliação prévia com sua descrição e foto, e o valor final é informado antes do serviço, no local.' },
+      { question: 'Quando eu pago pelo desentupimento?', answer: 'Após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito. Você só paga com o problema resolvido e conferido.' },
+      { question: 'O orçamento tem custo?', answer: 'A avaliação prévia pelo WhatsApp é feita com as informações e fotos que você envia. Informe bairro e problema pelo (41) 98517-1966 para a equipe orientar o próximo passo.' },
+      { question: 'Atendem fora do horário comercial?', answer: 'O atendimento regular é de segunda a sábado, com plantões sob consulta para urgências. Chame no WhatsApp (41) 98517-1966 informando o bairro para confirmar a disponibilidade.' },
+    ],
+    related: [
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Dúvidas frequentes', href: '/duvidas' },
+    ],
+  },
+  {
+    slug: 'ralo-entupido-o-que-fazer',
+    title: 'Ralo Entupido: O Que Fazer (Banheiro, Box e Quintal) | Água Fácil Curitiba',
+    h1: 'Ralo entupido: o que fazer antes de chamar a desentupidora',
+    description: 'Ralo do banheiro, do box ou do quintal entupido em Curitiba? Veja o que fazer com segurança e quando chamar a Água Fácil: WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-11',
+    image: raloEntupidoImage,
+    imageAlt: 'Técnico da Água Fácil desentupindo ralo de banheiro com máquina elétrica em Curitiba',
+    intro: [
+      'Água empoçada no box durante o banho, ralo do banheiro devolvendo água quando a máquina de lavar centrifuga, quintal alagando em dia de chuva: ralo entupido é um dos problemas mais comuns em casas e apartamentos de Curitiba — e um dos que mais pioram quando a gente tenta resolver do jeito errado.',
+      'Neste guia, a Água Fácil Desentupidora (Rua Luiz Maltaca, 36, CIC, Curitiba) explica o que você pode fazer com segurança, o que evitar e quais sinais indicam que a obstrução já está na rede, não só no ralo.',
+    ],
+    sections: [
+      {
+        heading: 'Primeiro, identifique onde está o problema',
+        paragraphs: [
+          'Ralo de box e de banheiro costuma entupir com cabelo, sabonete e sujeira acumulada na grelha e no sifão. Ralo de quintal e de área externa entope com folhas, terra e areia. Já quando a água retorna pelo ralo do banheiro ao usar outro ponto — máquina de lavar, pia, vaso —, a obstrução provavelmente está na rede principal, e limpar só o ralo resolve por poucos dias.',
+        ],
+      },
+      {
+        heading: 'O que você pode fazer com segurança',
+        paragraphs: ['Para obstruções leves e superficiais, estas medidas ajudam sem danificar a tubulação:'],
+        bullets: [
+          'Retire a grelha do ralo e remova cabelo e sujeira visível com luva',
+          'Despeje água quente (não fervente) aos poucos para amolecer gordura e sabão',
+          'Use o desentupidor de borracha com água cobrindo a borracha, vedando bem o ralo',
+          'No quintal, retire folhas e terra da grelha e da caixa de inspeção acessível',
+          'Mantenha uma telinha ou grelha fina no box para reter cabelo no dia a dia',
+        ],
+      },
+      {
+        heading: 'O que evitar',
+        paragraphs: [
+          'Não despeje soda cáustica nem produtos químicos agressivos no ralo: eles podem danificar vedações, oferecem risco de queimadura e dificultam o atendimento técnico, porque o profissional terá contato com o produto parado na tubulação. Também não enfie arame, fio ou cabo de vassoura: além de raramente resolver, pode empurrar a obstrução para um ponto mais difícil e até furar tubulação antiga.',
+        ],
+      },
+      {
+        heading: 'Quando chamar a desentupidora',
+        paragraphs: [
+          'Chame atendimento profissional se a água não desce, se o entupimento volta em poucos dias, se há cheiro de esgoto dentro de casa ou retorno de água em outro ponto. A Água Fácil desentope ralos de banheiro, box, sacada, quintal e área de serviço com máquinas elétricas K-50 e K-500 e ponteiras adequadas ao diâmetro do tubo — sem quebrar azulejos na maioria dos casos — e hidrojateamento quando a rede pede.',
+          'Atendimento nos 75 bairros de Curitiba — no Pinheirinho, no Portão, no Boqueirão, no Novo Mundo, no Cajuru, no Centro e nos demais — e na Região Metropolitana, mediante consulta. Chame no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194, informando o bairro e o comportamento da água. O valor é informado antes do serviço e o pagamento ocorre após a conclusão e validação no local.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Água quente resolve ralo entupido?', answer: 'Ajuda nos casos leves, amolecendo gordura e sabão acumulados, desde que não seja água fervente. Se a água continua empoçada ou o problema volta rápido, a obstrução está mais funda na tubulação.' },
+      { question: 'Por que o ralo do banheiro devolve água quando uso a máquina de lavar?', answer: 'Porque a obstrução provavelmente está na rede principal, que recebe vários pontos da casa. A água da máquina não encontra saída e retorna pelo ponto mais baixo, o ralo. Nesse caso é preciso desobstruir a rede, não só o ralo.' },
+      { question: 'Precisa quebrar o piso para desentupir o ralo?', answer: 'Na maioria dos casos, não. O desentupimento é mecânico, com máquinas K-50 e K-500 e ponteiras adequadas, justamente para desobstruir sem quebrar azulejos.' },
+      { question: 'Como peço o desentupimento do ralo em Curitiba?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando bairro e onde está o ralo. A Água Fácil tem sede na Rua Luiz Maltaca, 36, na CIC, e atende os 75 bairros de Curitiba e a Região Metropolitana.' },
+    ],
+    related: [
+      { label: 'Vaso sanitário entupido: o que fazer', href: '/blog/vaso-sanitario-entupido-o-que-fazer' },
+      { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
+      { label: 'Serviços de desentupimento', href: '/servicos' },
+      { label: 'Bairros atendidos', href: '/bairros' },
     ],
   },
 ];
