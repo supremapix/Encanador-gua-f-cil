@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -555,6 +555,180 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
       { label: 'Serviços de desentupimento', href: '/servicos' },
       { label: 'Bairros atendidos', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'desentupidora-barata-em-curitiba',
+    title: 'Desentupidora Barata em Curitiba: Preço Justo Sem Surpresa | Água Fácil',
+    h1: 'Desentupidora barata em Curitiba, com preço justo e sem surpresa',
+    description: 'Procurando desentupidora barata em Curitiba? Veja como economizar sem cair em preço-isca: avaliação antes, valor informado antes do serviço e pagamento só após concluir. (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-12',
+    image: desentupidoraBarataImage,
+    imageAlt: 'Técnico da Água Fácil desentupindo pia de cozinha com máquina elétrica em casa de Curitiba',
+    intro: [
+      'Quem pesquisa "desentupidora barata em Curitiba" geralmente quer duas coisas: resolver o entupimento sem gastar além do necessário e não ser surpreendido na hora de pagar. O problema é que o menor preço anunciado por telefone, sem nenhuma avaliação, costuma ser justamente o que mais encarece no local.',
+      'A Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, trabalha do jeito contrário: avaliação prévia pelo WhatsApp, valor e procedimento informados antes do serviço e pagamento só após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+    ],
+    sections: [
+      {
+        heading: 'Por que o preço mais baixo nem sempre é o mais barato',
+        paragraphs: [
+          'Preço fechado sem saber o que está entupido, onde está a obstrução e qual máquina será usada é chute — ou isca. No local, o valor "muda" porque o caso era outro, e você, com a casa alagada, acaba aceitando. O barato de verdade é o orçamento que nasce de uma avaliação: gravidade da obstrução, diâmetro da tubulação e máquina necessária (K-50 para ramais menores, K-500 para redes maiores e hidrojateamento nos casos pesados).',
+        ],
+      },
+      {
+        heading: 'Como economizar de verdade no desentupimento',
+        paragraphs: ['Algumas atitudes simples reduzem o custo final sem comprometer o serviço:'],
+        bullets: [
+          'Chame cedo, quando a água só desce devagar ou borbulha — obstrução leve é serviço mais simples',
+          'Não despeje soda cáustica nem produtos químicos: eles dificultam o atendimento e podem danificar vedações',
+          'Não empurre arame, fio ou cabo de vassoura: objeto preso na tubulação transforma serviço simples em retirada complexa',
+          'Envie foto ou vídeo do problema pelo WhatsApp: a equipe leva a máquina certa na primeira ida e evita visita desnecessária',
+          'Informe o bairro com precisão: quem tem sede na cidade organiza melhor o deslocamento',
+        ],
+      },
+      {
+        heading: 'O que a Água Fácil desentope em Curitiba',
+        paragraphs: [
+          'Pias de cozinha e lavatórios, vasos sanitários, ralos de banheiro, box, sacada e quintal, redes de esgoto, caixas de inspeção e caixas de gordura — com máquinas elétricas industriais e ponteiras mecânicas, sem quebrar azulejos na maioria dos serviços, e hidrojateamento de alta pressão quando o caso pede.',
+          'Atendimento nos 75 bairros de Curitiba — no Pinheirinho, no Portão, no Sítio Cercado, no Boqueirão, no Centro, no Batel, no Água Verde, no Cajuru e nos demais — e em municípios da Região Metropolitana, como São José dos Pinhais, Pinhais, Araucária e Colombo, mediante consulta de disponibilidade.',
+        ],
+      },
+      {
+        heading: 'Como pedir orçamento sem compromisso',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 ou ligue na central (41) 3345-1194. Informe nome, bairro ou cidade e descreva o problema: onde está entupido, desde quando, se a água retorna em outro ponto e se há cheiro de esgoto. Horário regular de segunda a sábado, com plantões sob consulta para urgências.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Qual é a desentupidora mais barata de Curitiba?', answer: 'Não existe preço único sério sem avaliação: o valor depende da gravidade da obstrução, do diâmetro da tubulação e da máquina necessária. A Água Fácil avalia pelo WhatsApp (41) 98517-1966, informa o valor antes do serviço e você paga só após a conclusão e validação no local.' },
+      { question: 'Vocês cobram taxa de visita?', answer: 'A avaliação prévia é feita pelo WhatsApp, com sua descrição e foto ou vídeo do problema, para a equipe levar a máquina certa na primeira ida. Informe o bairro pelo (41) 98517-1966 para orientar o próximo passo.' },
+      { question: 'Como pago pelo serviço?', answer: 'Após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.' },
+      { question: 'Atendem meu bairro em Curitiba?', answer: 'A Água Fácil tem sede na Rua Luiz Maltaca, 36, na CIC, e atende os 75 bairros de Curitiba e a Região Metropolitana, mediante consulta de disponibilidade pelo WhatsApp (41) 98517-1966.' },
+    ],
+    related: [
+      { label: 'Quanto custa desentupidora em Curitiba', href: '/blog/quanto-custa-desentupidora-em-curitiba' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Bairros atendidos', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'encanador-urgente-em-curitiba',
+    title: 'Encanador Urgente em Curitiba | Água Fácil — Vazamento e Entupimento',
+    h1: 'Encanador urgente em Curitiba',
+    description: 'Vazamento, cano estourado ou entupimento urgente em Curitiba? A Água Fácil atende seg–sáb com plantão sob consulta. WhatsApp (41) 98517-1966, sede na CIC.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-12',
+    image: encanadorUrgenteImage,
+    imageAlt: 'Encanador da Água Fácil consertando vazamento urgente sob a pia do banheiro em Curitiba',
+    intro: [
+      'Água escorrendo sem parar, vaso transbordando, ralo devolvendo esgoto: urgência hidráulica não espera o dia seguinte. O que você faz nos primeiros minutos — e para quem liga — decide se o problema fica restrito ao cano ou vira prejuízo no piso, no móvel e no vizinho de baixo.',
+      'A Água Fácil Desentupidora, na Rua Luiz Maltaca, 36, na CIC, em Curitiba, atende urgências de encanamento e desentupimento de segunda a sábado, com plantões sob consulta fora do horário comercial, nos 75 bairros da capital e na Região Metropolitana.',
+    ],
+    sections: [
+      {
+        heading: 'Primeiros minutos: o que fazer antes do encanador chegar',
+        paragraphs: ['Enquanto o atendimento não chega, estas medidas contêm o estrago:'],
+        bullets: [
+          'Feche o registro do ponto afetado ou o registro geral da casa, se a água não para',
+          'Desligue a energia do cômodo se houver água perto de tomadas ou equipamentos',
+          'Contenha a água com baldes e panos e afaste móveis e eletrônicos do caminho',
+          'Não despeje soda cáustica nem tente forçar arame na tubulação',
+          'Fotografe ou filme o problema: a imagem ajuda a equipe a levar peça e máquina certas',
+        ],
+      },
+      {
+        heading: 'Quais urgências a Água Fácil atende',
+        paragraphs: [
+          'Vazamentos em pias, lavatórios e tanques, torneiras e registros com defeito, válvulas de descarga travadas, vasos entupidos transbordando, ralos e redes de esgoto com retorno de água e caixas de gordura transbordando. O desentupimento é mecânico, com máquinas elétricas K-50 e K-500 e hidrojateamento quando necessário — sem quebrar azulejos na maioria dos serviços.',
+        ],
+      },
+      {
+        heading: 'Atendimento urgente nos bairros de Curitiba',
+        paragraphs: [
+          'Da sede na CIC, a equipe se desloca para toda Curitiba: no Pinheirinho, no Portão, no Novo Mundo, no Fazendinha, no Campo Comprido, no Santa Felicidade, no Centro, no Batel, no Água Verde, no Boqueirão, no Cajuru, no Bacacheri, no Sítio Cercado e nos demais bairros oficiais, além de São José dos Pinhais, Pinhais, Araucária e Colombo, mediante consulta de disponibilidade.',
+          'O valor e o procedimento são informados antes do serviço, definidos pela gravidade do problema e pelo material ou máquina necessários. O pagamento ocorre após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Como chamar agora',
+        paragraphs: [
+          'WhatsApp (41) 98517-1966 ou central (41) 3345-1194. Informe nome, bairro, o que está acontecendo e desde quando — e, se for seguro, envie foto ou vídeo. Com isso a equipe confirma a disponibilidade de horário e orienta o que fazer até a chegada.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem encanador urgente fora do horário comercial?', answer: 'O atendimento regular é de segunda a sábado, com plantões sob consulta para urgências. Chame no WhatsApp (41) 98517-1966 informando o bairro para confirmar a disponibilidade.' },
+      { question: 'O que faço se o cano estourou?', answer: 'Feche o registro geral, desligue a energia do cômodo se houver água perto de tomadas, contenha a água com baldes e chame a Água Fácil no WhatsApp (41) 98517-1966 com foto do local, se for seguro.' },
+      { question: 'Precisa quebrar a parede para consertar vazamento?', answer: 'Depende da origem do vazamento. Muitos casos são resolvidos no ponto acessível — sifão, registro, válvula, conexão. No local, o técnico avalia e informa o procedimento antes de executar.' },
+      { question: 'Como é definido o valor do atendimento urgente?', answer: 'Pela gravidade do problema, pelo acesso à tubulação e pelo material ou máquina necessários. O valor é informado antes do serviço e o pagamento é feito após a conclusão e validação, por PIX, débito ou crédito.' },
+    ],
+    related: [
+      { label: 'Encanador 24h em Curitiba', href: '/blog/encanador-24h-em-curitiba' },
+      { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
+      { label: 'Serviços', href: '/servicos' },
+      { label: 'Bairros atendidos', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'hidrojateamento-em-curitiba',
+    title: 'Hidrojateamento em Curitiba: Quando a Rede de Esgoto Precisa | Água Fácil',
+    h1: 'Hidrojateamento em Curitiba: desobstrução de esgoto com alta pressão',
+    description: 'Hidrojateamento em Curitiba para redes de esgoto, caixas de inspeção e gordura solidificada. Água Fácil, sede na CIC: WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-12',
+    image: hidrojateamentoImage,
+    imageAlt: 'Técnico da Água Fácil fazendo hidrojateamento de alta pressão em caixa de inspeção de esgoto em Curitiba',
+    intro: [
+      'Quando o entupimento volta poucos dias depois de desentupir, quando vários pontos da casa devolvem água ao mesmo tempo ou quando a caixa de inspeção está tomada por gordura e sujeira, o problema provavelmente não é um ponto isolado: é a rede. É aí que entra o hidrojateamento.',
+      'A Água Fácil Desentupidora, na Rua Luiz Maltaca, 36, na CIC, em Curitiba, usa hidrojateamento de alta pressão combinado às máquinas elétricas K-50 e K-500 para desobstruir e limpar redes de esgoto residenciais, comerciais e de condomínios.',
+    ],
+    sections: [
+      {
+        heading: 'O que é hidrojateamento e como funciona',
+        paragraphs: [
+          'O hidrojateamento lança água em alta pressão por uma mangueira com bico específico inserida na tubulação, a partir de um ponto de acesso como a caixa de inspeção. O jato desmancha e arrasta gordura solidificada, incrustações, areia, folhas e resíduos acumulados nas paredes do tubo — não apenas abre uma passagem, como faz a ponteira mecânica sozinha, mas limpa o caminho.',
+        ],
+      },
+      {
+        heading: 'Sinais de que sua rede precisa de hidrojateamento',
+        paragraphs: ['Estes sintomas costumam indicar obstrução ou sujeira acumulada na rede principal:'],
+        bullets: [
+          'Água retornando pelo ralo do banheiro ao usar máquina de lavar, pia ou vaso',
+          'Entupimentos que voltam em poucos dias, mesmo após desentupir o ponto',
+          'Cheiro de esgoto persistente dentro de casa ou no quintal',
+          'Caixa de inspeção ou de gordura transbordando com frequência',
+          'Escoamento lento em vários pontos ao mesmo tempo',
+        ],
+      },
+      {
+        heading: 'Onde o hidrojateamento é aplicado',
+        paragraphs: [
+          'Redes de esgoto de casas, comércios e condomínios, ramais externos, caixas de inspeção, saídas de caixas de gordura e tubulações de maior diâmetro. A escolha entre máquina elétrica, hidrojateamento ou a combinação dos dois é feita após a avaliação do caso — nem todo entupimento precisa de alta pressão, e usar a técnica certa evita custo desnecessário.',
+          'Atendimento nos 75 bairros de Curitiba — no Pinheirinho, no Portão, no Boqueirão, no Cajuru, no Centro, no Sítio Cercado e nos demais — e na Região Metropolitana, como São José dos Pinhais, Pinhais, Araucária e Colombo, mediante consulta de disponibilidade.',
+        ],
+      },
+      {
+        heading: 'Como pedir avaliação',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194, informando bairro, tipo de imóvel e os sintomas: quais pontos retornam água, desde quando e se há cheiro de esgoto. O valor e o procedimento são informados antes do serviço e o pagamento ocorre após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Atendimento de segunda a sábado, com plantões sob consulta para urgências.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Hidrojateamento quebra a tubulação?', answer: 'Aplicado com pressão e bico adequados ao diâmetro e ao estado do tubo, o hidrojateamento limpa sem quebrar. O técnico avalia a rede antes e informa o procedimento; tubulação antiga ou danificada pede cuidado redobrado na escolha da técnica.' },
+      { question: 'Qual a diferença entre desentupir com máquina e hidrojatear?', answer: 'A máquina elétrica com ponteira mecânica abre passagem pela obstrução. O hidrojateamento, com água em alta pressão, também lava as paredes internas do tubo, removendo gordura e incrustações que causam o retorno rápido do entupimento.' },
+      { question: 'Hidrojateamento resolve raiz na tubulação?', answer: 'O jato remove resíduos e raízes finas acumuladas, mas raiz grossa que invadiu e danificou o tubo pode exigir reparo da tubulação. A avaliação no local indica o procedimento correto antes da execução.' },
+      { question: 'Como peço hidrojateamento em Curitiba?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando bairro e sintomas. A Água Fácil tem sede na Rua Luiz Maltaca, 36, na CIC, e atende os 75 bairros de Curitiba e a Região Metropolitana.' },
+    ],
+    related: [
+      { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
+      { label: 'Ralo entupido: o que fazer', href: '/blog/ralo-entupido-o-que-fazer' },
+      { label: 'Serviços de desentupimento', href: '/servicos' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
     ],
   },
 ];
