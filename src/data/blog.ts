@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -728,6 +728,192 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
       { label: 'Ralo entupido: o que fazer', href: '/blog/ralo-entupido-o-que-fazer' },
       { label: 'Serviços de desentupimento', href: '/servicos' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupimento-de-esgoto-em-curitiba',
+    title: 'Desentupimento de Esgoto em Curitiba | Água Fácil na CIC',
+    h1: 'Desentupimento de esgoto em Curitiba',
+    description: 'Esgoto entupido em Curitiba: retorno de água, cheiro forte e caixa de inspeção cheia. A Água Fácil desentope a rede principal com máquina e hidrojateamento. WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-13',
+    image: esgotoCuritibaImage,
+    imageAlt: 'Técnico da Água Fácil desentupindo caixa de inspeção de esgoto com máquina elétrica em casa de Curitiba',
+    intro: [
+      'Quando vários pontos da casa começam a falhar ao mesmo tempo — o vaso borbulha, o ralo do banheiro devolve água e a pia da cozinha desce devagar — o problema costuma estar na rede principal de esgoto, e não em um ramal isolado. É o entupimento que pede equipamento profissional, porque a obstrução fica enterrada, longe do alcance de desentupidor manual.',
+      'A Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba, faz desentupimento de rede de esgoto em residências, condomínios e comércios dos 75 bairros da capital e da Região Metropolitana, com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão.',
+    ],
+    sections: [
+      {
+        heading: 'Sinais de que o esgoto principal está entupido',
+        paragraphs: [
+          'O sinal mais claro é o retorno simultâneo: ao dar descarga, a água sobe no ralo do box; ao usar a máquina de lavar, a caixa de inspeção transborda no quintal. Cheiro forte de esgoto dentro de casa, mesmo com tudo fechado, e barulho de borbulha nos ralos também indicam que a rede principal está com a passagem comprometida.',
+          'As causas mais comuns em Curitiba são acúmulo de gordura solidificada, raízes de árvores que invadem a tubulação enterrada, papel e objetos jogados no vaso e, em casas mais antigas, trechos de tubo deformados ou com declividade perdida. Identificar a causa importa porque define a técnica: máquina com ponteira mecânica, hidrojateamento ou, em caso de tubo danificado, reparo da tubulação.',
+        ],
+        bullets: [
+          'Água retornando em mais de um ponto ao mesmo tempo',
+          'Caixa de inspeção cheia ou transbordando no quintal ou na garagem',
+          'Cheiro de esgoto persistente dentro do imóvel',
+          'Ralos borbulhando ao dar descarga ou usar a máquina de lavar',
+        ],
+      },
+      {
+        heading: 'Como a Água Fácil desentope a rede de esgoto',
+        paragraphs: [
+          'O trabalho começa pela caixa de inspeção: é por ela que o técnico acessa a rede principal sem quebrar piso nem azulejo. Com a máquina elétrica e o cabo espiral com ponteira adequada ao diâmetro do tubo, a obstrução é rompida e arrastada. Quando há gordura incrustada nas paredes do tubo, o hidrojateamento lava a rede por dentro, o que reduz bastante a chance de o entupimento voltar em poucos meses.',
+          'Antes de executar, você recebe a avaliação e o valor do serviço; o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Se a avaliação mostrar tubo quebrado ou raiz grossa danificando a rede, o procedimento correto é informado antes — ninguém é surpreendido no meio do serviço.',
+        ],
+      },
+      {
+        heading: 'O que fazer enquanto a equipe não chega',
+        paragraphs: [
+          'Reduza o uso de água nos pontos que retornam, principalmente descarga e máquina de lavar, para não piorar o transbordamento. Não jogue soda cáustica nem produtos químicos fortes na rede: além do risco para quem vai manusear a tubulação, eles não dissolvem raiz nem gordura solidificada em tubo enterrado e podem danificar conexões.',
+          'Se a caixa de inspeção estiver acessível, uma foto dela pelo WhatsApp ajuda a equipe a já levar o equipamento certo. Informe o bairro, a rua e quais pontos estão retornando: a sede na CIC tem saída rápida para bairros como no Pinheirinho, no Portão, no Novo Mundo, no Fazendinha e no Sítio Cercado, e atende também no Centro, no Batel, no Água Verde, no Boqueirão e no Cajuru, além da Região Metropolitana mediante consulta.',
+        ],
+      },
+      {
+        heading: 'Como evitar que o esgoto entupa de novo',
+        paragraphs: [
+          'A prevenção mais eficaz é simples: não jogar óleo de cozinha na pia, manter a caixa de gordura limpa, não descartar papel higiênico, lenço umedecido e fio dental no vaso e ficar atento a árvores plantadas sobre o trajeto da rede. Em condomínios e comércios com grande volume, a limpeza preventiva programada da rede e das caixas evita o transbordamento justamente no horário de maior movimento.',
+          'Atendimento de segunda a sábado, com plantões sob consulta para urgências. Para pedir desentupimento de esgoto em Curitiba, chame no WhatsApp (41) 98517-1966 ou ligue na central (41) 3345-1194.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Precisa quebrar o piso para desentupir o esgoto?', answer: 'Na maioria dos casos, não. O acesso é feito pela caixa de inspeção, e a máquina elétrica ou o hidrojateamento trabalham por dentro da tubulação. Quebra só é cogitada quando a avaliação mostra tubo danificado, e isso é informado antes do serviço.' },
+      { question: 'Esgoto entupido é responsabilidade do morador ou da Sanepar?', answer: 'A rede interna do imóvel, até a caixa de ligação com a rua, é responsabilidade do proprietário ou do condomínio. Se o retorno acontece mesmo sem uso de água dentro de casa e atinge vários imóveis da rua, pode ser a rede pública — nesse caso, vale acionar também a Sanepar. A avaliação no local ajuda a diferenciar.' },
+      { question: 'Quanto custa desentupir o esgoto em Curitiba?', answer: 'O valor depende da gravidade da obstrução, do diâmetro da tubulação e do equipamento necessário (máquina elétrica ou hidrojateamento). A Água Fácil informa o valor e o procedimento antes do serviço, sem taxa oculta, e o pagamento ocorre após a conclusão e a validação no local.' },
+      { question: 'Vocês atendem condomínio e comércio?', answer: 'Sim. A Água Fácil atende residências, condomínios e estabelecimentos comerciais em Curitiba e na Região Metropolitana, incluindo prumadas, caixas de inspeção e redes principais. A sede fica na Rua Luiz Maltaca, 36, na CIC.' },
+    ],
+    related: [
+      { label: 'Caixa de inspeção entupida: o que fazer', href: '/blog/caixa-de-inspecao-entupida-o-que-fazer' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Serviços de desentupimento', href: '/servicos' },
+    ],
+  },
+  {
+    slug: 'encanador-no-pinheirinho',
+    title: 'Encanador no Pinheirinho | Água Fácil, sede na CIC',
+    h1: 'Encanador no Pinheirinho, em Curitiba',
+    description: 'Precisa de encanador no Pinheirinho? A Água Fácil sai da sede na CIC e atende vazamentos, registros, torneiras e desentupimentos no bairro e região. WhatsApp (41) 98517-1966.',
+    category: 'Bairros de Curitiba',
+    date: '2026-12-13',
+    image: encanadorPinheirinhoImage,
+    imageAlt: 'Encanador da Água Fácil consertando vazamento embaixo da pia de cozinha no Pinheirinho, em Curitiba',
+    intro: [
+      'O Pinheirinho é um dos bairros mais populosos da zona sul de Curitiba, cortado pela Linha Verde e vizinho do Capão Raso, do Novo Mundo e do Sítio Cercado. Com muitas casas antigas e comércio forte ao longo das avenidas, vazamento embaixo da pia, registro travado e ralo lento são chamados frequentes de quem mora ou trabalha no bairro.',
+      'A Água Fácil Desentupidora tem sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com deslocamento direto para o Pinheirinho pela região sul. A equipe atende encanamento e desentupimento: conserto de vazamentos, troca de torneiras e registros, reparo de descarga e desobstrução de pias, vasos, ralos e rede de esgoto.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Pinheirinho',
+        paragraphs: [
+          'Nas casas e sobrados do bairro, os pedidos mais comuns são vazamento no sifão e nas conexões embaixo da pia, torneira pingando, válvula de descarga que não para de correr e registro geral travado. Nos comércios da região, entram também a limpeza de caixa de gordura e o desentupimento de ralos de área de serviço e cozinha.',
+          'A avaliação prévia pode começar pelo WhatsApp: envie o bairro, a rua e uma foto do ponto com problema, se for seguro. Isso ajuda a equipe a levar a peça e a ferramenta certas e a informar o procedimento e o valor antes da visita, sem taxa oculta.',
+        ],
+        bullets: [
+          'Conserto de vazamentos em pias, tanques e tubulações aparentes',
+          'Troca de torneiras, registros e reparos de descarga',
+          'Desentupimento de pia, vaso sanitário, ralo e rede de esgoto',
+          'Limpeza de caixa de gordura residencial e comercial',
+        ],
+      },
+      {
+        heading: 'Vazamento embaixo da pia: o que conferir antes de chamar',
+        paragraphs: [
+          'Se a água pinga só quando a pia é usada, o problema costuma estar no sifão ou nas porcas de vedação. Se pinga sem parar, mesmo com a torneira fechada, a origem pode ser a ligação flexível ou o registro debaixo da bancada. Fechar o registro do ponto (ou o geral do imóvel) interrompe o vazamento e evita dano ao móvel enquanto o encanador não chega.',
+          'Evite apertar conexões plásticas com força excessiva: a rosca trinca e o vazamento piora. Também não vale vedar com massa ou fita por fora — a vedação correta é interna, com anel e aperto na medida. O reparo bem feito resolve na visita e evita o retorno do problema poucos dias depois.',
+        ],
+      },
+      {
+        heading: 'Atendimento no Pinheirinho e bairros vizinhos',
+        paragraphs: [
+          'Saindo da sede na CIC, a Água Fácil atende o Pinheirinho e os bairros do entorno da zona sul, como no Capão Raso, no Novo Mundo, no Sítio Cercado, no Xaxim e no Boqueirão, além de todos os 75 bairros oficiais de Curitiba e municípios da Região Metropolitana mediante consulta de disponibilidade.',
+          'O atendimento é de segunda a sábado, com plantões sob consulta para urgências — vazamento que não para e esgoto retornando não esperam o dia seguinte. O pagamento é realizado após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Como pedir encanador no Pinheirinho',
+        paragraphs: [
+          'Chame no WhatsApp (41) 98517-1966 ou ligue na central (41) 3345-1194, informando o bairro, a rua e o que está acontecendo: onde vaza, desde quando e se o registro fecha. Com essas informações, a equipe confirma a disponibilidade de horário e já orienta o que fazer até a chegada.',
+          'A Água Fácil é uma empresa local, com sede própria na CIC e equipe técnica uniformizada — quem procura encanador no Pinheirinho fala direto com a empresa que vai executar o serviço, sem intermediário.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês têm loja ou filial no Pinheirinho?', answer: 'A sede da Água Fácil fica na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba. O Pinheirinho é atendido com deslocamento da equipe a partir da sede, com saída rápida para a zona sul da cidade.' },
+      { question: 'Encanador também desentope pia e vaso?', answer: 'Sim. A mesma equipe faz o serviço de encanamento (vazamentos, torneiras, registros e descargas) e o desentupimento mecânico de pias, vasos sanitários, ralos, caixas de gordura e rede de esgoto, com máquinas elétricas industriais e hidrojateamento.' },
+      { question: 'Atendem urgência no Pinheirinho fora do horário comercial?', answer: 'O atendimento regular é de segunda a sábado, com plantões sob consulta para urgências. Chame no WhatsApp (41) 98517-1966 descrevendo o problema para confirmar a disponibilidade do plantão.' },
+      { question: 'Como é definido o preço do serviço?', answer: 'O orçamento é fixado de acordo com o problema encontrado, o material necessário e a complexidade do reparo. O valor e o procedimento são informados antes do serviço, e o pagamento ocorre após a conclusão e a validação no local, por PIX, débito ou crédito.' },
+    ],
+    related: [
+      { label: 'Página do bairro Pinheirinho', href: '/bairro/pinheirinho' },
+      { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+      { label: 'Bairros atendidos em Curitiba', href: '/bairros' },
+    ],
+  },
+  {
+    slug: 'caixa-de-inspecao-entupida-o-que-fazer',
+    title: 'Caixa de Inspeção Entupida: o que Fazer | Água Fácil',
+    h1: 'Caixa de inspeção entupida: o que fazer',
+    description: 'Caixa de inspeção cheia, transbordando ou com cheiro de esgoto? Entenda as causas, o que fazer na hora e quando chamar a Água Fácil em Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Guias práticos',
+    date: '2026-12-13',
+    image: caixaInspecaoImage,
+    imageAlt: 'Técnico da Água Fácil abrindo tampa de caixa de inspeção de esgoto em condomínio de Curitiba',
+    intro: [
+      'A caixa de inspeção é aquela tampa no quintal, na garagem ou na calçada interna por onde passa a rede de esgoto do imóvel. Quando ela enche, transborda ou exala cheiro forte, é o sinal mais visível de que a rede principal está obstruída — e também o ponto certo por onde o desentupimento profissional é feito, sem quebrar piso.',
+      'Neste guia, a Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, explica o que a caixa de inspeção cheia significa, o que você pode fazer na hora com segurança e quando é caso de chamar a equipe com máquina elétrica ou hidrojateamento.',
+    ],
+    sections: [
+      {
+        heading: 'Para que serve a caixa de inspeção',
+        paragraphs: [
+          'A caixa de inspeção reúne os ramais de esgoto da casa — banheiros, cozinha e área de serviço — e conduz tudo para a rede da rua. Ela existe justamente para dar acesso à tubulação enterrada: por ela, o técnico enxerga o nível da rede, identifica onde está a obstrução e introduz o cabo da máquina desentupidora ou a mangueira do hidrojateamento.',
+          'Em funcionamento normal, a caixa fica praticamente vazia, com a água escoando pelo canal do fundo. Caixa com nível alto, água parada ou resíduos acumulados indica que algo está segurando a passagem mais adiante, entre a caixa e a ligação com a rua, ou em um dos ramais que chegam nela.',
+        ],
+      },
+      {
+        heading: 'Caixa cheia ou transbordando: causas mais comuns',
+        paragraphs: [
+          'As causas se repetem nos atendimentos em Curitiba: gordura solidificada vinda da cozinha (principalmente quando a caixa de gordura está cheia ou não existe), raízes de árvores que entram pelas juntas do tubo, papel e objetos descartados no vaso e, em imóveis antigos, tubo deformado ou com declividade perdida, onde o resíduo decanta e forma a obstrução aos poucos.',
+          'Se a caixa enche mesmo sem ninguém usar água dentro de casa, e vizinhos relatam o mesmo problema, a obstrução pode estar na rede pública da rua — nesse caso, além do atendimento no imóvel, vale acionar a Sanepar. A avaliação no local diferencia uma situação da outra.',
+        ],
+        bullets: [
+          'Gordura solidificada e caixa de gordura sem limpeza',
+          'Raízes de árvores invadindo a tubulação enterrada',
+          'Papel, lenço umedecido e objetos jogados no vaso sanitário',
+          'Tubo antigo deformado ou com caimento insuficiente',
+        ],
+      },
+      {
+        heading: 'O que fazer na hora, com segurança',
+        paragraphs: [
+          'Primeiro, reduza o uso de água: evite descarga repetida, máquina de lavar e banhos longos enquanto a caixa estiver transbordando, para não espalhar esgoto pelo quintal. Não jogue soda cáustica nem produtos químicos na caixa — eles não dissolvem raiz nem gordura em tubo enterrado, geram calor e risco para quem for manusear a rede depois.',
+          'Se for abrir a tampa para olhar, use luvas, não coloque as mãos dentro da caixa e lave bem as mãos depois: esgoto carrega bactérias. Uma foto da caixa aberta, enviada pelo WhatsApp, já ajuda a equipe a avaliar o nível e levar o equipamento adequado. Evite tentar desobstruir com vergalhão ou mangueira comum: além de raramente resolver, pode empurrar a obstrução para um trecho pior ou danificar o tubo.',
+        ],
+      },
+      {
+        heading: 'Como é o desentupimento pela caixa de inspeção',
+        paragraphs: [
+          'O técnico trabalha a partir da caixa, com máquina elétrica industrial e cabo espiral com ponteira mecânica dimensionada para o tubo, rompendo e arrastando a obstrução. Quando há gordura incrustada nas paredes, o hidrojateamento lava a rede por dentro e devolve o diâmetro original do tubo, o que espaça bastante o retorno do problema.',
+          'O valor e o procedimento são informados antes do serviço, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. A Água Fácil atende os 75 bairros de Curitiba — do Centro à CIC, no Pinheirinho, no Portão, no Boqueirão e no Sítio Cercado — e a Região Metropolitana, de segunda a sábado, com plantões sob consulta para urgências. WhatsApp (41) 98517-1966 e central (41) 3345-1194.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Posso limpar a caixa de inspeção por conta própria?', answer: 'Retirar folhas e sujeira superficial da tampa, sim. Mas caixa cheia ou transbordando indica obstrução na rede enterrada, que pede máquina profissional. Mexer sem luva e sem equipamento expõe você a bactérias e raramente resolve a causa.' },
+      { question: 'Caixa de inspeção e caixa de gordura são a mesma coisa?', answer: 'Não. A caixa de gordura recebe só a água da cozinha e retém a gordura antes de ela chegar à rede. A caixa de inspeção reúne o esgoto geral do imóvel e dá acesso à rede principal. Caixa de gordura cheia é uma das causas de a caixa de inspeção entupir.' },
+      { question: 'Precisa quebrar o piso para desentupir pela caixa?', answer: 'Não. A caixa de inspeção existe exatamente para dar acesso à rede sem quebra. A máquina elétrica e o hidrojateamento trabalham por dentro da tubulação a partir dela. Quebra só entra em cena se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Com que frequência devo revisar a caixa de inspeção?', answer: 'Vale olhar a caixa a cada limpeza da caixa de gordura e sempre que surgirem sinais como cheiro forte, borbulha nos ralos ou escoamento lento em vários pontos. Em condomínios e comércios, a revisão preventiva programada evita transbordamento em horário de movimento.' },
+    ],
+    related: [
+      { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
+      { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
       { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
     ],
   },

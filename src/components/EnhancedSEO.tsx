@@ -20,7 +20,7 @@ export const EnhancedSEO: React.FC<EnhancedSEOProps> = ({
   description,
   canonical,
   type = 'website',
-  ogImage = COMPANY_DATA.heroImages[0].url,
+  ogImage = 'https://www.aguafacil.app.br/images/agua-facil-og.jpg',
   noindex = false,
   breadcrumbs = [],
   faqItems = [],
