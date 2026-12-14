@@ -48,17 +48,32 @@
       "permanent": true
     },
     {
-      "source": "/municipios/:slug*",
+      "source": "/municipios",
+      "destination": "/cidades",
+      "permanent": true
+    },
+    {
+      "source": "/municipios/:slug+",
       "destination": "/cidade/:slug*",
       "permanent": true
     },
     {
-      "source": "/municipio/:slug*",
+      "source": "/municipio",
+      "destination": "/cidades",
+      "permanent": true
+    },
+    {
+      "source": "/municipio/:slug+",
       "destination": "/cidade/:slug*",
       "permanent": true
     },
     {
-      "source": "/local/:slug*",
+      "source": "/local",
+      "destination": "/bairros",
+      "permanent": true
+    },
+    {
+      "source": "/local/:slug+",
       "destination": "/bairro/:slug*",
       "permanent": true
     },
