@@ -18,7 +18,7 @@
       "permanent": true
     },
     {
-      "source": "/bairros/:slug*",
+      "source": "/bairros/:slug+",
       "destination": "/bairro/:slug*",
       "permanent": true
     },
@@ -43,7 +43,7 @@
       "permanent": true
     },
     {
-      "source": "/cidades/:slug*",
+      "source": "/cidades/:slug+",
       "destination": "/cidade/:slug*",
       "permanent": true
     },
