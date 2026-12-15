@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -914,6 +914,194 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
       { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
       { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'caca-vazamentos-em-curitiba',
+    title: 'Caça Vazamentos em Curitiba | Água Fácil Desentupidora na CIC',
+    h1: 'Caça vazamentos em Curitiba: como encontrar sem quebrar a casa toda',
+    description: 'Conta de água subiu, parede com mancha ou hidrômetro girando sem uso? A Água Fácil faz caça vazamentos em Curitiba com avaliação prévia pelo WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-14',
+    image: cacaVazamentosImage,
+    imageAlt: 'Técnico da Água Fácil com equipamento de escuta procurando vazamento em parede com mancha de umidade em Curitiba',
+    intro: [
+      'Quem pesquisa "caça vazamentos em Curitiba" geralmente já viu um dos sinais clássicos: a conta de água subiu sem mudar o consumo, apareceu mancha de umidade na parede ou no teto, o piso ficou estufado ou o hidrômetro gira mesmo com todas as torneiras fechadas. O vazamento escondido desperdiça água todos os dias e, se demorar, compromete pintura, piso e até a estrutura.',
+      'A Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba, atende caça vazamentos e reparos hidráulicos nos 75 bairros da capital e na Região Metropolitana, de segunda a sábado, com plantões sob consulta para urgências. A ideia do serviço é simples: localizar o ponto do vazamento antes de abrir parede ou piso, para o reparo ser pontual — e não uma obra de tentativa e erro.',
+    ],
+    sections: [
+      {
+        heading: 'Sinais de vazamento escondido que merecem atenção',
+        paragraphs: [
+          'Nem todo vazamento pinga na frente dos olhos. Os mais caros são os que ficam dentro da parede, sob o piso ou na rede enterrada do quintal. Alguns sinais ajudam a desconfiar cedo, antes do prejuízo crescer.',
+        ],
+        bullets: [
+          'Conta de água bem acima do normal, sem mudança de hábito na casa',
+          'Hidrômetro girando com todas as torneiras e descargas fechadas',
+          'Mancha de umidade, bolha na pintura ou mofo que volta sempre no mesmo lugar',
+          'Piso estufado, rejunte escurecido ou som oco ao bater no revestimento',
+          'Ruído de água correndo na parede mesmo sem ninguém usando água',
+          'Caixa d’água esvaziando rápido ou bomba ligando sem consumo',
+        ],
+      },
+      {
+        heading: 'Como é feita a localização do vazamento',
+        paragraphs: [
+          'O atendimento começa com uma avaliação prévia pelo WhatsApp: você conta o sintoma, o bairro e, se for seguro, envia foto ou vídeo da mancha, do hidrômetro ou do ponto suspeito. Com isso, a equipe já chega sabendo se o caso parece ser rede interna, ramal da caixa d’água, descarga vazando ou tubulação enterrada.',
+          'No local, a investigação segue por eliminação: fecha-se registro por registro para isolar trechos da rede, observa-se o hidrômetro e escuta-se a tubulação nos pontos de acesso. Em vazamento sob pressão, a água escapando produz ruído característico, e a escuta técnica ajuda a indicar o trecho exato antes de qualquer quebra. Só depois de localizado o ponto é que se abre o mínimo necessário para o reparo.',
+        ],
+      },
+      {
+        heading: 'Vazamento ou entupimento? Às vezes é os dois',
+        paragraphs: [
+          'Mancha de umidade nem sempre é cano de água furado: rede de esgoto obstruída também infiltra, principalmente em caixa de inspeção cheia, ralo de banheiro e tubulação antiga com junta aberta. Nesses casos, desentupir com máquina elétrica ou hidrojateamento resolve a causa, e não só o sintoma.',
+          'Por isso o atendimento da Água Fácil junta as duas frentes: caça vazamentos, reparos hidráulicos, troca de torneiras e registros e desentupimento mecânico com máquinas industriais K-50 e K-500. Se o problema for na rede pública da rua, a equipe orienta o acionamento da Sanepar depois de confirmar que a origem não está dentro do imóvel.',
+        ],
+      },
+      {
+        heading: 'O que fazer enquanto o técnico não chega',
+        paragraphs: [
+          'Se o vazamento é visível e forte, feche o registro geral ou o registro do trecho afetado para conter o desperdício e evitar dano maior. Evite quebrar parede ou piso por conta própria no escuro: sem localização prévia, é comum abrir vários pontos e continuar sem achar o furo, aumentando o custo do conserto depois.',
+          'O valor e o procedimento são informados antes do serviço, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Para pedir avaliação em Curitiba — no Centro, no Batel, no Portão, no Pinheirinho, no Boqueirão, no Sítio Cercado ou na CIC — chame no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Precisa quebrar a parede para achar o vazamento?', answer: 'A localização é feita antes, por isolamento de trechos, observação do hidrômetro e escuta da tubulação. A abertura, quando necessária, é pontual, só no trecho indicado — não é quebra de tentativa e erro pela casa toda.' },
+      { question: 'Como sei se o vazamento é dentro da minha casa ou na rua?', answer: 'Feche o registro geral e observe o hidrômetro: se ele continuar girando, o vazamento está entre o hidrômetro e o registro, ou na ligação. Se parar, o problema está na rede interna. A avaliação no local confirma e, sendo rede pública, a orientação é acionar a Sanepar.' },
+      { question: 'Conta de água alta sempre significa vazamento?', answer: 'Nem sempre: descarga vazando direto no vaso, caixa d’água transbordando pelo ladrão e torneira pingando também elevam o consumo. Todos esses pontos são verificados na avaliação, porque o conserto de cada um é diferente.' },
+      { question: 'Vocês atendem quais bairros de Curitiba?', answer: 'Os 75 bairros oficiais de Curitiba e municípios da Região Metropolitana, mediante consulta de disponibilidade. A sede fica na Rua Luiz Maltaca, 36, na CIC, o que agiliza a zona oeste e a zona sul da cidade.' },
+    ],
+    related: [
+      { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
+      { label: 'Encanador urgente em Curitiba', href: '/blog/encanador-urgente-em-curitiba' },
+      { label: 'Caixa de inspeção entupida: o que fazer', href: '/blog/caixa-de-inspecao-entupida-o-que-fazer' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-na-cic',
+    title: 'Encanador na CIC (Cidade Industrial) em Curitiba | Água Fácil',
+    h1: 'Encanador na CIC em Curitiba: sede no bairro, atendimento rápido',
+    description: 'Precisa de encanador na CIC? A Água Fácil tem sede na Rua Luiz Maltaca, 36, na Cidade Industrial, e atende casas, comércios e indústrias. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-14',
+    image: encanadorCicImage,
+    imageAlt: 'Encanador da Água Fácil reparando tubulação sob pia em imóvel na CIC, em Curitiba',
+    intro: [
+      'Procurar encanador na CIC (Cidade Industrial) tem uma vantagem que poucos bairros de Curitiba têm: a Água Fácil Desentupidora é sediada no próprio bairro, na Rua Luiz Maltaca, 36. Isso significa deslocamento curto para as vilas da Cidade Industrial e para os bairros vizinhos da zona oeste, sem depender de equipe vindo de longe.',
+      'O atendimento cobre casas, comércios, restaurantes, oficinas e indústrias da região: desentupimento de pia, vaso, ralo e esgoto, limpeza de caixa de gordura, caça vazamentos, reparos hidráulicos e troca de torneiras e registros. De segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Por que a sede na CIC faz diferença no atendimento',
+        paragraphs: [
+          'Na prática, sede no bairro encurta o tempo entre o chamado e a chegada da equipe, principalmente nas vilas da Cidade Industrial e nos bairros do entorno, como no Fazendinha, no Campo Comprido, no Augusta, no Riviera, no São Miguel e no Tatuquara. Também facilita o retorno se o serviço precisar de uma segunda visita de conferência.',
+          'Antes de sair, a equipe faz avaliação prévia pelo WhatsApp: você envia o endereço, descreve o problema e, se for seguro, manda foto ou vídeo. Assim o técnico já leva a máquina e as peças certas — desentupidora elétrica industrial, hidrojateamento ou material de reparo hidráulico — e resolve na primeira ida sempre que possível.',
+        ],
+      },
+      {
+        heading: 'Serviços de encanador mais pedidos na Cidade Industrial',
+        paragraphs: [
+          'A CIC mistura moradia, comércio de rua e galpões industriais, e cada perfil tem um problema típico. Em casas e sobrados, predominam pia e ralo entupidos, vaso que não desce e vazamento em registro. Em restaurantes, lanchonetes e cozinhas industriais, o campeão é a caixa de gordura cheia e a rede de esgoto sobrecarregada. Em galpões e empresas, aparecem rede pluvial obstruída, caixa de inspeção cheia e manutenção preventiva programada.',
+        ],
+        bullets: [
+          'Desentupimento de pia, vaso sanitário, ralo e rede de esgoto',
+          'Limpeza de caixa de gordura para comércios e restaurantes',
+          'Caça vazamentos e reparos hidráulicos em geral',
+          'Troca de torneiras, registros e válvulas de descarga',
+          'Hidrojateamento de alta pressão em redes incrustadas',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento, do chamado ao pagamento',
+        paragraphs: [
+          'Você chama no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194, informa o bairro e o problema, e recebe a orientação inicial. No local, o técnico avalia, explica o procedimento e informa o valor antes de começar — sem taxa oculta. O desentupimento é mecânico, com máquinas K-50 e K-500 e ponteiras adequadas ao tubo, sem quebrar azulejos na maioria dos casos.',
+          'O pagamento é feito após a conclusão e a validação do serviço no local, por PIX, cartão de débito ou crédito. Para empresas e condomínios da CIC, vale combinar revisão preventiva da caixa de gordura e da rede de esgoto fora do horário de movimento, evitando transbordamento em pleno expediente.',
+        ],
+      },
+      {
+        heading: 'Atendimento além da CIC, sem perder a agilidade',
+        paragraphs: [
+          'Da sede na Rua Luiz Maltaca, 36, a equipe atende os 75 bairros de Curitiba — no Pinheirinho, no Portão, no Novo Mundo, no Boqueirão, no Sítio Cercado, no Centro e no Batel, entre outros — e municípios da Região Metropolitana, como Araucária, Campo Largo, São José dos Pinhais, Pinhais e Colombo, mediante consulta de disponibilidade.',
+          'Se o seu problema é na CIC, a dica é simples: chame quem já está no bairro. Envie uma mensagem no WhatsApp (41) 98517-1966 com o endereço e uma foto do problema para receber a avaliação inicial.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil fica mesmo na CIC?', answer: 'Sim. A sede fica na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), em Curitiba/PR, CEP 81310-060. É de lá que as equipes saem para os atendimentos na cidade e na Região Metropolitana.' },
+      { question: 'Vocês atendem empresas e indústrias da Cidade Industrial?', answer: 'Sim: comércios, restaurantes, oficinas, galpões e indústrias, incluindo limpeza de caixa de gordura, desentupimento de rede de esgoto e manutenção preventiva programada fora do horário de movimento.' },
+      { question: 'Precisa quebrar piso ou azulejo para desentupir?', answer: 'Na maioria dos casos, não. O trabalho é mecânico, por dentro da tubulação, com máquinas elétricas industriais e, quando necessário, hidrojateamento. Se a avaliação mostrar tubo danificado, isso é informado antes de qualquer quebra.' },
+      { question: 'Atendem urgência fora do horário comercial?', answer: 'O atendimento regular é de segunda a sábado, com plantões sob consulta para urgências. Chame no WhatsApp (41) 98517-1966 informando o problema e o endereço para verificar a disponibilidade do plantão.' },
+    ],
+    related: [
+      { label: 'Desentupidora na CIC', href: '/desentupidora-cic' },
+      { label: 'Encanador no Pinheirinho', href: '/blog/encanador-no-pinheirinho' },
+      { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-sitio-cercado',
+    title: 'Desentupidora no Sítio Cercado em Curitiba | Água Fácil',
+    h1: 'Desentupidora no Sítio Cercado em Curitiba',
+    description: 'Pia, vaso, ralo ou esgoto entupido no Sítio Cercado? A Água Fácil atende o bairro e toda a zona sul de Curitiba com máquina elétrica e hidrojateamento. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-14',
+    image: desentupidoraSitioCercadoImage,
+    imageAlt: 'Técnico da Água Fácil com máquina desentupidora elétrica na caixa de inspeção de casa no Sítio Cercado, em Curitiba',
+    intro: [
+      'Quem mora no Sítio Cercado conhece bem o roteiro: pia da cozinha que começa a descer devagar, ralo do banheiro devolvendo água, vaso que precisa de duas descargas e, no pior dia, a caixa de inspeção transbordando no quintal. É um dos bairros mais populosos da zona sul de Curitiba, com muitas casas e sobrados — e rede de esgoto que trabalha pesado o ano inteiro.',
+      'A Água Fácil Desentupidora atende o Sítio Cercado e os bairros vizinhos da zona sul, saindo da sede na Rua Luiz Maltaca, 36, na CIC. O serviço é mecânico, com máquinas desentupidoras elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Entupimentos mais comuns no Sítio Cercado',
+        paragraphs: [
+          'Em casas e sobrados do bairro, os chamados se concentram em alguns pontos. Na cozinha, gordura acumulada no sifão e na caixa de gordura. No banheiro, ralo com cabelo e sabão, e vaso obstruído por papel e objetos. No quintal e na garagem, caixa de inspeção cheia por raiz de árvore, gordura solidificada e tubo antigo com caimento perdido.',
+        ],
+        bullets: [
+          'Pia de cozinha entupida por gordura',
+          'Vaso sanitário que não desce ou volta água',
+          'Ralo de banheiro e área de serviço devolvendo água',
+          'Caixa de gordura cheia em casas e comércios',
+          'Caixa de inspeção transbordando no quintal',
+          'Rede de esgoto lenta em vários pontos da casa ao mesmo tempo',
+        ],
+      },
+      {
+        heading: 'Como é o desentupimento sem quebrar sua casa',
+        paragraphs: [
+          'O trabalho é feito por dentro da tubulação: o técnico acessa a rede pelo ralo, pelo vaso ou pela caixa de inspeção e introduz o cabo espiral da máquina elétrica com a ponteira certa para cada tubo, rompendo e arrastando a obstrução. Quando há gordura incrustada nas paredes do cano, o hidrojateamento lava a rede por dentro e devolve o diâmetro original, espaçando o retorno do problema.',
+          'Antes de começar, o procedimento e o valor são informados, sem taxa oculta. O pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Se a avaliação mostrar tubo danificado ou obstrução na rede pública da rua, você é orientado na hora, inclusive sobre o acionamento da Sanepar quando for o caso.',
+        ],
+      },
+      {
+        heading: 'Zona sul atendida a partir da CIC',
+        paragraphs: [
+          'Além do Sítio Cercado, a equipe atende os bairros vizinhos da zona sul — no Ganchinho, no Umbará, no Alto Boqueirão, no Boqueirão, no Xaxim, no Pinheirinho e no Tatuquara — e os demais bairros de Curitiba, totalizando os 75 bairros oficiais, além da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para agilizar, envie no WhatsApp o endereço no Sítio Cercado, o ponto entupido e, se for seguro, uma foto ou vídeo. Com a avaliação prévia, o técnico já chega com o equipamento adequado e resolve na primeira visita sempre que possível.',
+        ],
+      },
+      {
+        heading: 'O que evitar enquanto espera o atendimento',
+        paragraphs: [
+          'Evite jogar soda cáustica e produtos químicos fortes no ralo ou no vaso: eles raramente dissolvem a obstrução, geram calor, podem danificar tubulação antiga e ainda oferecem risco para quem for manusear a rede depois. Também não force o desentupimento com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água da casa até a chegada da equipe. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Sítio Cercado.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Sítio Cercado?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Ganchinho, Umbará, Alto Boqueirão, Xaxim e Pinheirinho. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem sem quebrar piso e azulejo?', answer: 'Na maioria dos casos, sim. O desentupimento é mecânico, por dentro da tubulação, a partir do ralo, do vaso ou da caixa de inspeção. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem comércio e restaurante no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Sítio Cercado e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Pinheirinho', href: '/blog/encanador-no-pinheirinho' },
+      { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
+      { label: 'Caixa de inspeção entupida: o que fazer', href: '/blog/caixa-de-inspecao-entupida-o-que-fazer' },
       { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
     ],
   },
