@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -1103,6 +1103,195 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
       { label: 'Caixa de inspeção entupida: o que fazer', href: '/blog/caixa-de-inspecao-entupida-o-que-fazer' },
       { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-no-portao',
+    title: 'Encanador no Portão em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Portão em Curitiba',
+    description: 'Vazamento, torneira pingando, descarga com defeito ou entupimento no Portão? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-15',
+    image: encanadorPortaoImage,
+    imageAlt: 'Encanador da Água Fácil reparando sifão e tubulação embaixo da pia de cozinha de apartamento no Portão, em Curitiba',
+    intro: [
+      'O Portão é um dos bairros mais completos e movimentados de Curitiba: prédios residenciais, casas, comércios e o terminal que liga a região ao resto da cidade. Com tanto imóvel em uso intenso, problema hidráulico aparece sem avisar — torneira que não para de pingar, sifão vazando embaixo da pia, descarga que não para de correr, ralo devolvendo água e aquela mancha de umidade que cresce na parede.',
+      'A Água Fácil Desentupidora atende o Portão saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Portão',
+        paragraphs: [
+          'Em apartamentos e casas do bairro, os chamados mais comuns são reparos pontuais que, se adiados, viram conta de água alta e dano em móvel e piso. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e embaixo de pia e tanque',
+          'Caixa acoplada vazando ou enchendo sem parar',
+          'Pia, vaso e ralo entupidos',
+          'Caça vazamentos em parede, piso e rede interna',
+          'Limpeza de caixa de gordura em casas e comércios',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'Você chama pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informa o endereço no Portão e descreve o problema — foto ou vídeo do ponto com defeito ajuda na avaliação prévia. No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta.',
+          'O pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Em prédios, o serviço é feito com cuidado para não afetar os vizinhos: registro fechado só no trecho necessário e área de trabalho protegida e limpa ao final.',
+        ],
+      },
+      {
+        heading: 'Portão e bairros vizinhos atendidos',
+        paragraphs: [
+          'Além do Portão, a equipe atende os bairros do entorno — no Novo Mundo, no Capão Raso, no Água Verde, no Santa Quitéria, no Fazendinha e no Campo Comprido — e os demais bairros de Curitiba, totalizando os 75 bairros oficiais, além da Região Metropolitana mediante consulta de disponibilidade.',
+          'Se o problema for entupimento recorrente em vários pontos ao mesmo tempo, a avaliação inclui a caixa de inspeção e a rede de esgoto, porque ralo e vaso lentos juntos costumam indicar obstrução mais adiante na tubulação, e não defeito isolado de cada peça.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não dá para adiar',
+        paragraphs: [
+          'Conta de água subindo sem mudar o consumo, hidrômetro girando com tudo fechado, cheiro de esgoto voltando pelo ralo e mancha de umidade que aumenta são sinais de vazamento ou obstrução em evolução. Quanto antes localizar, menor o reparo — e menor o desperdício de água.',
+          'Evite produtos químicos fortes para desentupir e não force registros antigos com ferramenta inadequada, pois a quebra de uma peça ressecada pode transformar um reparo simples em vazamento grande. Na dúvida, feche o registro do trecho e chame a equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Portão?', answer: 'Sim, todo o bairro, incluindo prédios, casas e comércios, e os bairros vizinhos como Novo Mundo, Capão Raso e Água Verde. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Fazem reparo sem quebrar parede e piso?', answer: 'Sempre que possível, sim. O diagnóstico localiza o ponto do problema antes de qualquer abertura, e desentupimento é mecânico, por dentro da tubulação. Se precisar abrir, você é informado antes.' },
+      { question: 'Atendem urgência fora do horário comercial?', answer: 'O atendimento regular é de segunda a sábado, com plantões sob consulta para urgências. Chame no WhatsApp (41) 98517-1966 e informe o endereço no Portão para consultar disponibilidade.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, com o endereço e a descrição do problema. O valor final é confirmado na avaliação no local, antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador na CIC', href: '/blog/encanador-na-cic' },
+      { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
+      { label: 'Vazamento na descarga: o que fazer', href: '/blog/vazamento-na-descarga-o-que-fazer' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-boqueirao',
+    title: 'Desentupidora no Boqueirão em Curitiba | Água Fácil',
+    h1: 'Desentupidora no Boqueirão em Curitiba',
+    description: 'Pia, vaso, ralo, caixa de gordura ou esgoto entupido no Boqueirão? A Água Fácil atende o bairro com máquina elétrica e hidrojateamento. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-15',
+    image: desentupidoraBoqueiraoImage,
+    imageAlt: 'Técnico da Água Fácil com máquina desentupidora elétrica na caixa de inspeção de casa no Boqueirão, em Curitiba',
+    intro: [
+      'O Boqueirão é um dos bairros mais populosos de Curitiba, com muitas casas, sobrados e comércios de rua. Nesse perfil de imóvel, entupimento costuma aparecer na caixa de inspeção do quintal, na caixa de gordura da cozinha e na rede de esgoto que recebe a água de todos os pontos da casa — e quando ela trava, pia, ralo e vaso começam a falhar juntos.',
+      'A Água Fácil Desentupidora atende o Boqueirão e toda a zona sul da capital, saindo da sede na Rua Luiz Maltaca, 36, na CIC. O desentupimento é mecânico, com máquinas elétricas industriais K-50 e K-500, e hidrojateamento de alta pressão para gordura incrustada e rede longa, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Entupimentos mais comuns no Boqueirão',
+        paragraphs: [
+          'Os chamados no bairro se concentram em pontos bem conhecidos de quem atende a região. Em casas antigas, raiz de árvore e tubo com caimento perdido aparecem com frequência na rede externa; em comércios e restaurantes, a caixa de gordura é a vilã número um.',
+        ],
+        bullets: [
+          'Caixa de inspeção transbordando no quintal ou na garagem',
+          'Caixa de gordura cheia em casas, lanchonetes e restaurantes',
+          'Pia de cozinha entupida por gordura',
+          'Vaso sanitário que não desce ou volta água',
+          'Ralo de banheiro e área de serviço devolvendo água',
+          'Rede de esgoto lenta em vários pontos ao mesmo tempo',
+        ],
+      },
+      {
+        heading: 'Desentupimento sem quebrar sua casa',
+        paragraphs: [
+          'O trabalho é feito por dentro da tubulação: o técnico acessa a rede pelo ralo, pelo vaso ou pela caixa de inspeção e introduz o cabo espiral da máquina elétrica com a ponteira adequada, rompendo e arrastando a obstrução. Quando há gordura incrustada nas paredes do cano, o hidrojateamento lava a rede por dentro e devolve o diâmetro original, espaçando o retorno do problema.',
+          'Antes de começar, o procedimento e o valor são informados, sem taxa oculta. O pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito. Se a avaliação mostrar tubo danificado ou obstrução na rede pública da rua, você é orientado na hora, inclusive sobre o acionamento da Sanepar quando for o caso.',
+        ],
+      },
+      {
+        heading: 'Zona sul atendida a partir da CIC',
+        paragraphs: [
+          'Além do Boqueirão, a equipe atende os bairros vizinhos — no Alto Boqueirão, no Xaxim, no Hauer, no Uberaba, no Sítio Cercado e no Pinheirinho — e os demais bairros de Curitiba, totalizando os 75 bairros oficiais, além da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para agilizar o atendimento, envie no WhatsApp o endereço no Boqueirão, o ponto entupido e, se for seguro, uma foto ou vídeo da caixa de inspeção ou do ralo. Com a avaliação prévia, o técnico já chega com o equipamento adequado e resolve na primeira visita sempre que possível.',
+        ],
+      },
+      {
+        heading: 'O que evitar enquanto espera a equipe',
+        paragraphs: [
+          'Evite soda cáustica e produtos químicos fortes: eles raramente dissolvem a obstrução, geram calor, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água da casa até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Boqueirão.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Boqueirão?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Alto Boqueirão, Xaxim, Hauer e Sítio Cercado. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem sem quebrar piso e calçada?', answer: 'Na maioria dos casos, sim. O desentupimento é mecânico, por dentro da tubulação, a partir do ralo, do vaso ou da caixa de inspeção. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem comércio e restaurante no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Boqueirão e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Sítio Cercado', href: '/blog/desentupidora-no-sitio-cercado' },
+      { label: 'Limpeza de caixa de gordura em Curitiba', href: '/blog/limpeza-de-caixa-de-gordura-em-curitiba' },
+      { label: 'Caixa de inspeção entupida: o que fazer', href: '/blog/caixa-de-inspecao-entupida-o-que-fazer' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'vazamento-na-descarga-o-que-fazer',
+    title: 'Vazamento na Descarga: o que Fazer | Água Fácil Curitiba',
+    h1: 'Vazamento na descarga: o que fazer antes de chamar o encanador',
+    description: 'Descarga vazando, caixa acoplada enchendo sem parar ou água correndo no vaso? Veja as causas, o que fazer na hora e quando chamar a Água Fácil em Curitiba.',
+    category: 'Guia prático',
+    date: '2026-12-15',
+    image: vazamentoDescargaImage,
+    imageAlt: 'Encanador da Água Fácil reparando o mecanismo interno de caixa acoplada com vazamento em banheiro em Curitiba',
+    intro: [
+      'Descarga vazando é um dos problemas hidráulicos que mais desperdiçam água dentro de casa — e muita gente só percebe quando a conta sobe ou quando ouve aquele fio de água correndo no vaso durante a noite. O defeito pode estar na caixa acoplada, na válvula de descarga de parede ou nas vedações, e quase sempre tem conserto sem trocar o vaso.',
+      'Neste guia, a Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, explica as causas mais comuns, o que você pode verificar com segurança e quando vale chamar um encanador para resolver de uma vez nos 75 bairros da capital e na Região Metropolitana.',
+    ],
+    sections: [
+      {
+        heading: 'Causas mais comuns do vazamento na descarga',
+        paragraphs: [
+          'Na caixa acoplada, o vazamento costuma vir da vedação do mecanismo de saída ressecada, da boia desregulada que deixa a água passar do nível e escoar pelo ladrão, ou da válvula de entrada que não fecha por completo. Na válvula de parede, o desgaste do reparo interno faz a água passar direto, mesmo sem acionar.',
+          'Também aparecem vazamentos na ligação entre a caixa e o vaso, no flexível de alimentação e no registro. Cada ponto pede uma peça e um cuidado diferente — por isso trocar peça no escuro costuma sair mais caro do que diagnosticar primeiro.',
+        ],
+        bullets: [
+          'Água correndo sem parar dentro do vaso',
+          'Caixa acoplada enchendo e esvaziando sozinha de tempos em tempos',
+          'Água pingando atrás ou embaixo da caixa',
+          'Descarga fraca, que precisa acionar duas vezes',
+          'Barulho de água na parede mesmo com tudo fechado',
+        ],
+      },
+      {
+        heading: 'O que fazer na hora, com segurança',
+        paragraphs: [
+          'O primeiro passo é fechar o registro de alimentação da caixa ou da válvula, que geralmente fica na parede atrás do vaso. Isso interrompe o desperdício e evita que um vazamento maior molhe o banheiro enquanto você decide o conserto.',
+          'Com o registro fechado, observe onde a água aparece: dentro do vaso, atrás da caixa, no flexível ou no piso. Se souber e for seguro, retire a tampa da caixa acoplada e veja se a água passa do nível marcado ou se a boia está travada. Não force peças plásticas antigas, que quebram fácil, e não use ferramenta em porca ressecada sem experiência — um trinco na louça transforma reparo simples em troca de vaso.',
+        ],
+      },
+      {
+        heading: 'Quando chamar o encanador',
+        paragraphs: [
+          'Chame um profissional quando o vazamento continuar com o registro fechado, quando houver água no piso ou na parede, quando a válvula for de parede e precisar abrir o reparo, ou quando a troca simples de vedação não resolver. Nesses casos, o diagnóstico no local identifica a peça certa e evita retrabalho.',
+          'A Água Fácil atende reparos de descarga, caixa acoplada, torneiras, registros e vazamentos em geral em Curitiba, de segunda a sábado, com plantões sob consulta para urgências. O procedimento e o valor são informados antes do serviço, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Como evitar que o problema volte',
+        paragraphs: [
+          'Vedações e reparos têm vida útil: depois de anos de uso, a borracha resseca e a válvula perde a vedação. Evite jogar produtos químicos fortes dentro da caixa, que atacam as borrachas, e não apoie peso na tampa da caixa acoplada. Se a pressão da rede for muito alta, vale avaliar a instalação de redutor, porque pressão excessiva desgasta válvula e flexível mais rápido.',
+          'Para pedir atendimento, chame no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194, informando o bairro e se a descarga é de caixa acoplada ou válvula de parede. Uma foto do conjunto ajuda na avaliação prévia e o técnico já chega com as peças prováveis.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Descarga vazando gasta muita água?', answer: 'Sim. Um fio de água correndo sem parar no vaso desperdiça água o dia inteiro e pode elevar bastante a conta. Fechar o registro de alimentação interrompe o desperdício até o reparo.' },
+      { question: 'Precisa trocar o vaso inteiro?', answer: 'Na maioria dos casos, não. O defeito costuma estar em vedação, boia, válvula de entrada ou reparo da válvula de parede, peças substituíveis sem trocar a louça.' },
+      { question: 'Vocês consertam válvula de descarga de parede?', answer: 'Sim, incluindo troca do reparo interno da válvula e de registros, além de caixa acoplada, torneiras e vazamentos em geral, em toda Curitiba.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro e o tipo de descarga. O valor final é confirmado na avaliação no local, antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Portão', href: '/blog/encanador-no-portao' },
+      { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
+      { label: 'Vaso sanitário entupido: o que fazer', href: '/blog/vaso-sanitario-entupido-o-que-fazer' },
+      { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
     ],
   },
 ];
