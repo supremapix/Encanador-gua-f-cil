@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -1292,6 +1292,186 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
       { label: 'Vaso sanitário entupido: o que fazer', href: '/blog/vaso-sanitario-entupido-o-que-fazer' },
       { label: 'Encanador perto de mim em Curitiba', href: '/blog/encanador-perto-de-mim-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-no-novo-mundo',
+    title: 'Encanador no Novo Mundo em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Novo Mundo em Curitiba',
+    description: 'Pia entupida, vazamento, torneira pingando ou descarga com defeito no Novo Mundo? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-16',
+    image: encanadorNovoMundoImage,
+    imageAlt: 'Encanador da Água Fácil desentupindo pia de cozinha com máquina elétrica em casa no Novo Mundo, em Curitiba',
+    intro: [
+      'O Novo Mundo é um bairro residencial tradicional da zona sul de Curitiba, vizinho no Portão, no Capão Raso, no Hauer e no Xaxim, com casas, sobrados e comércios que usam a rede hidráulica o dia inteiro. Quando a pia da cozinha não desce, o ralo do banheiro devolve água ou aparece um vazamento, o morador precisa de um encanador que conheça a região e resolva sem enrolação.',
+      'A Água Fácil Desentupidora atende o Novo Mundo saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Novo Mundo',
+        paragraphs: [
+          'Nas casas e comércios do bairro, os chamados mais comuns envolvem entupimento de pia de cozinha por gordura, vazamento em sifão e flexível, torneira que não para de pingar e descarga que corre sem parar. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente',
+          'Caixa acoplada vazando ou enchendo sem parar',
+          'Caça vazamentos e reparo pontual de tubulação',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Novo Mundo e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Água que desce devagar, borbulhar no ralo quando a máquina de lavar esvazia, mau cheiro voltando pelo ralo e mancha de umidade que cresce na parede são sinais de obstrução ou vazamento em andamento. Esperar costuma transformar um desentupimento simples em retorno de esgoto ou dano em piso e móvel.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na zona sul a partir do Novo Mundo',
+        paragraphs: [
+          'Do Novo Mundo, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Capão Raso, no Pinheirinho, no Hauer, no Xaxim, no Portão e no Sítio Cercado, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Novo Mundo.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Novo Mundo?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Capão Raso, Pinheirinho, Hauer e Xaxim. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem pia de cozinha sem quebrar nada?', answer: 'Sim. O desentupimento é mecânico, com máquina elétrica por dentro da tubulação, a partir do ralo da pia. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem em horário de urgência?', answer: 'O atendimento regular é de segunda a sábado. Para urgências, há plantões sob consulta — chame no WhatsApp (41) 98517-1966 e informe a situação.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Novo Mundo e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Portão', href: '/blog/encanador-no-portao' },
+      { label: 'Encanador no Pinheirinho', href: '/blog/encanador-no-pinheirinho' },
+      { label: 'Pia de cozinha entupida: o que fazer', href: '/blog/pia-de-cozinha-entupida-o-que-fazer' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-xaxim',
+    title: 'Desentupidora no Xaxim em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Xaxim em Curitiba',
+    description: 'Esgoto voltando, caixa de inspeção cheia ou ralo entupido no Xaxim? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-16',
+    image: desentupidoraXaximImage,
+    imageAlt: 'Técnico da Água Fácil fazendo hidrojateamento em caixa de inspeção de esgoto em frente a casa no Xaxim, em Curitiba',
+    intro: [
+      'O Xaxim é um dos bairros mais populosos da zona sul de Curitiba, entre no Hauer, no Boqueirão, no Alto Boqueirão, no Sítio Cercado e no Pinheirinho. Com muitas casas e redes de esgoto antigas, os problemas mais comuns são caixa de inspeção cheia, esgoto voltando pelo ralo e tubulação obstruída por gordura e raízes.',
+      'A Água Fácil Desentupidora atende o Xaxim saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Xaxim',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. O diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, comércios e condomínios do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água da casa até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Xaxim.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Xaxim?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Hauer, Boqueirão, Alto Boqueirão e Sítio Cercado. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem comércio e condomínio no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios e condomínios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Xaxim e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Boqueirão', href: '/blog/desentupidora-no-boqueirao' },
+      { label: 'Desentupidora no Sítio Cercado', href: '/blog/desentupidora-no-sitio-cercado' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+      { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'troca-de-torneira-e-registro-em-curitiba',
+    title: 'Troca de Torneira e Registro em Curitiba | Água Fácil',
+    h1: 'Troca de torneira e registro em Curitiba: quando trocar e como é feito',
+    description: 'Torneira pingando, registro que não fecha ou vazamento na rosca? Veja quando vale reparar, quando trocar e como a Água Fácil faz a troca em Curitiba.',
+    category: 'Guia prático',
+    date: '2026-12-16',
+    image: trocaTorneiraImage,
+    imageAlt: 'Encanador da Água Fácil trocando torneira cromada de cozinha com chave inglesa em Curitiba',
+    intro: [
+      'Torneira que pinga sem parar, registro que gira em falso ou vazamento na rosca são problemas pequenos na aparência e caros no acumulado: desperdiçam água o dia inteiro, mancham a bancada e podem molhar o móvel por baixo da pia. A boa notícia é que, na maioria dos casos, a solução é reparo pontual ou troca da peça, sem obra.',
+      'Neste guia, a Água Fácil Desentupidora, com sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba, explica como identificar se basta trocar o reparo interno ou se a peça inteira precisa ser substituída, e como o serviço é feito nos bairros da capital e na Região Metropolitana.',
+    ],
+    sections: [
+      {
+        heading: 'Reparo ou troca: como decidir',
+        paragraphs: [
+          'Quando a torneira pinga pelo bico, o defeito costuma estar no reparo interno — vedação ressecada ou mecanismo gasto — e a troca só dessa peça resolve. Quando há vazamento pelo corpo, folga que não firma mais, corrosão visível ou a torneira é muito antiga e sem reparo disponível, a troca completa sai mais em conta do que insistir em consertos repetidos.',
+          'No registro, o sinal de alerta é ele não interromper totalmente a água ou vazar pelo eixo ao abrir e fechar. Registro que não fecha impede qualquer manutenção na rede interna da casa, por isso a troca não deve ser adiada.',
+        ],
+        bullets: [
+          'Pingamento contínuo pelo bico da torneira',
+          'Vazamento na rosca ou na base da peça',
+          'Registro que gira em falso ou não fecha a água',
+          'Corrosão, trinca ou folga no corpo da torneira',
+          'Água com pressão fraca só naquele ponto',
+        ],
+      },
+      {
+        heading: 'Como a troca é feita, passo a passo',
+        paragraphs: [
+          'O técnico fecha o registro do trecho, drena a água da tubulação e remove a peça antiga sem forçar a louça ou a bancada. A rosca é limpa e vedada com material adequado, a peça nova é instalada e alinhada, e o conjunto é testado com a água aberta, conferindo vazamento em repouso e em uso.',
+          'Se a peça nova for fornecida pelo cliente, a instalação é feita com o mesmo cuidado; se preferir, a equipe orienta o modelo compatível com o ponto — torneira de bancada ou de parede, registro de gaveta ou de pressão — antes da compra, para não haver retrabalho.',
+        ],
+      },
+      {
+        heading: 'Erros comuns de quem tenta trocar sozinho',
+        paragraphs: [
+          'Os problemas mais vistos em chamados de correção são excesso de fita veda-rosca, que trinca a peça plástica, aperto exagerado, que espana a rosca, e esquecer de fechar o registro antes de soltar a torneira. Em prédios, também é comum a peça nova ter rosca incompatível com a instalação antiga.',
+          'Se você começou e a água não para de sair ou a rosca espanou, feche o registro geral e chame um encanador: continuar forçando costuma transformar uma troca simples em reparo de tubulação dentro da parede.',
+        ],
+      },
+      {
+        heading: 'Atendimento em Curitiba e Região Metropolitana',
+        paragraphs: [
+          'A Água Fácil faz troca e reparo de torneiras, registros, válvulas de descarga, sifões e flexíveis em Curitiba, de segunda a sábado, com plantões sob consulta. O procedimento e o valor são informados antes do serviço, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+          'Para pedir atendimento, chame no WhatsApp (41) 98517-1966 ou na central (41) 3345-1194, informando o bairro e, se possível, enviando uma foto da torneira ou do registro atual.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Torneira pingando precisa trocar a torneira inteira?', answer: 'Nem sempre. Na maioria dos casos, basta trocar o reparo interno ou a vedação. A troca completa é indicada quando há corrosão, trinca, folga no corpo ou falta de reparo compatível para o modelo.' },
+      { question: 'Vocês instalam torneira que eu já comprei?', answer: 'Sim. A equipe instala a peça do cliente e testa o conjunto. Se quiser orientação antes de comprar, envie uma foto do ponto pelo WhatsApp (41) 98517-1966 para confirmar o tipo de rosca e de fixação.' },
+      { question: 'Registro que não fecha é urgente?', answer: 'É um reparo prioritário: sem o registro funcionando, qualquer vazamento na rede interna exige fechar o registro geral ou o cavalete. A troca é rápida e evita transtorno maior numa emergência.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro e o tipo de peça. O valor final é confirmado na avaliação no local, antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Vazamento na descarga: o que fazer', href: '/blog/vazamento-na-descarga-o-que-fazer' },
+      { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
+      { label: 'Encanador no Novo Mundo', href: '/blog/encanador-no-novo-mundo' },
+      { label: 'Encanador urgente em Curitiba', href: '/blog/encanador-urgente-em-curitiba' },
     ],
   },
 ];
