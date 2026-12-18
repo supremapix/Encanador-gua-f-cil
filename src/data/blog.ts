@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -1472,6 +1472,185 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Caça vazamentos em Curitiba', href: '/blog/caca-vazamentos-em-curitiba' },
       { label: 'Encanador no Novo Mundo', href: '/blog/encanador-no-novo-mundo' },
       { label: 'Encanador urgente em Curitiba', href: '/blog/encanador-urgente-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-no-capao-raso',
+    title: 'Encanador no Capão Raso em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Capão Raso em Curitiba',
+    description: 'Pia entupida, vazamento, torneira pingando ou descarga com defeito no Capão Raso? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-17',
+    image: encanadorCapaoRasoImage,
+    imageAlt: 'Encanador da Água Fácil desentupindo pia de cozinha com máquina elétrica em casa no Capão Raso, em Curitiba',
+    intro: [
+      'O Capão Raso é um bairro residencial e comercial movimentado da zona sul de Curitiba, vizinho no Novo Mundo, no Pinheirinho, no Hauer e no Xaxim, cortado por vias de grande circulação e com muitas casas, sobrados, prédios e comércios. Quando a pia da cozinha não desce, o ralo devolve água ou surge um vazamento, o morador precisa de um encanador que atenda a região com rapidez e resolva na primeira visita.',
+      'A Água Fácil Desentupidora atende o Capão Raso saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Capão Raso',
+        paragraphs: [
+          'Nos imóveis do bairro, os chamados mais comuns envolvem entupimento de pia de cozinha por gordura, vazamento em sifão e flexível, torneira pingando sem parar e descarga que corre direto. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente',
+          'Caixa acoplada vazando ou enchendo sem parar',
+          'Caça vazamentos e reparo pontual de tubulação',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Capão Raso e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Água que desce devagar, borbulhar no ralo quando a máquina de lavar esvazia, mau cheiro voltando pelo ralo e mancha de umidade que cresce na parede são sinais de obstrução ou vazamento em andamento. Esperar costuma transformar um desentupimento simples em retorno de esgoto ou dano em piso e móvel.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na zona sul a partir do Capão Raso',
+        paragraphs: [
+          'Do Capão Raso, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Novo Mundo, no Pinheirinho, no Hauer, no Xaxim e no Sítio Cercado, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Capão Raso.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Capão Raso?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Novo Mundo, Pinheirinho, Hauer e Xaxim. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem pia de cozinha sem quebrar nada?', answer: 'Sim. O desentupimento é mecânico, com máquina elétrica por dentro da tubulação, a partir do ralo da pia. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem em horário de urgência?', answer: 'O atendimento regular é de segunda a sábado. Para urgências, há plantões sob consulta — chame no WhatsApp (41) 98517-1966 e informe a situação.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Capão Raso e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Novo Mundo', href: '/blog/encanador-no-novo-mundo' },
+      { label: 'Encanador no Pinheirinho', href: '/blog/encanador-no-pinheirinho' },
+      { label: 'Desentupidora no Hauer', href: '/blog/desentupidora-no-hauer' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-hauer',
+    title: 'Desentupidora no Hauer em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Hauer em Curitiba',
+    description: 'Esgoto voltando, caixa de inspeção cheia ou ralo entupido no Hauer? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-17',
+    image: desentupidoraHauerImage,
+    imageAlt: 'Técnico da Água Fácil fazendo hidrojateamento em caixa de inspeção de esgoto em frente a casa no Hauer, em Curitiba',
+    intro: [
+      'O Hauer é um bairro tradicional da zona sul de Curitiba, entre no Boqueirão, no Xaxim, no Novo Mundo, no Capão Raso e no Fanny, com perfil misto de moradias, comércios e oficinas. Com redes de esgoto antigas em muitas ruas, os problemas mais comuns são caixa de inspeção cheia, esgoto voltando pelo ralo e tubulação obstruída por gordura, areia e raízes.',
+      'A Água Fácil Desentupidora atende o Hauer saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Hauer',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. O diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, comércios e condomínios do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água da casa até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Hauer.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Hauer?', answer: 'Sim, todo o bairro e a zona sul de Curitiba, incluindo Boqueirão, Xaxim, Novo Mundo e Capão Raso. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem comércio e condomínio no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios e condomínios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Hauer e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Xaxim', href: '/blog/desentupidora-no-xaxim' },
+      { label: 'Desentupidora no Boqueirão', href: '/blog/desentupidora-no-boqueirao' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+      { label: 'Desentupimento de esgoto em Curitiba', href: '/blog/desentupimento-de-esgoto-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-em-sao-jose-dos-pinhais',
+    title: 'Desentupidora em São José dos Pinhais | Água Fácil Desentupidora',
+    h1: 'Desentupidora em São José dos Pinhais',
+    description: 'Desentupimento, hidrojateamento e encanador em São José dos Pinhais com atendimento da Água Fácil, sede em Curitiba. Consulte disponibilidade: WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-17',
+    image: desentupidoraSaoJoseImage,
+    imageAlt: 'Técnico da Água Fácil chegando com máquina desentupidora em casa em São José dos Pinhais, na Região Metropolitana de Curitiba',
+    intro: [
+      'São José dos Pinhais é uma das maiores cidades da Região Metropolitana de Curitiba, com bairros residenciais extensos, condomínios, comércios e um forte polo industrial. Quem mora na cidade e enfrenta pia entupida, esgoto voltando ou vazamento costuma procurar uma desentupidora com estrutura completa, e não uma solução improvisada.',
+      'A Água Fácil Desentupidora atende São José dos Pinhais mediante consulta de disponibilidade, saindo da sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba. O atendimento usa desentupimento mecânico com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências. Não há filial na cidade: o deslocamento é confirmado no orçamento, sem taxa oculta.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços atendidos em São José dos Pinhais',
+        paragraphs: [
+          'A mesma estrutura que atende Curitiba é deslocada para São José dos Pinhais: diagnóstico no local, equipamento adequado ao diâmetro da tubulação e procedimento informado antes do serviço. Os chamados mais comuns na cidade envolvem esgoto, caixa de gordura e pias de cozinha em casas e comércios.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto, pia, ralo, vaso e tanque',
+          'Limpeza de caixa de gordura e desobstrução de caixa de inspeção',
+          'Hidrojateamento de rede externa obstruída',
+          'Caça vazamentos e reparos hidráulicos pontuais',
+          'Troca de torneira, registro e válvula de descarga',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento na cidade',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informe o bairro em São José dos Pinhais, a rua e o problema — foto ou vídeo curto ajuda na avaliação prévia. A equipe confirma a disponibilidade de deslocamento, o procedimento provável e as condições antes da visita.',
+          'No local, o técnico confirma o diagnóstico, informa o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Bairros e regiões da cidade no raio de atendimento',
+        paragraphs: [
+          'O atendimento alcança, mediante consulta, regiões como Centro, Afonso Pena, Guatupê, Ipê, São Marcos, Borda do Campo, Quississana, Parque da Fonte, Cidade Jardim, Cruzeiro, Colônia Rio Grande e Miringuava, além de condomínios e áreas industriais. Se o seu bairro não estiver na lista, consulte pelo WhatsApp: a disponibilidade é confirmada caso a caso, sem promessa automática.',
+          'Para quem está em Curitiba, o atendimento segue nos 75 bairros oficiais da capital, com a mesma equipe e os mesmos equipamentos.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não vale esperar',
+        paragraphs: [
+          'Água retornando pelo ralo do banheiro, borbulhas no vaso ao usar a pia e cheiro forte de esgoto dentro de casa indicam obstrução na rede principal, não só no ponto visível. Nesses casos, desentupir apenas a pia resolve por poucos dias.',
+          'Evite soda cáustica e produtos corrosivos: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Se houver vazamento ativo, feche o registro geral do imóvel até a chegada da equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil tem filial em São José dos Pinhais?', answer: 'Não. A sede fica na Rua Luiz Maltaca, 36, na CIC, em Curitiba. São José dos Pinhais é atendida mediante consulta de disponibilidade, com o deslocamento confirmado no orçamento, sem taxa oculta.' },
+      { question: 'Quais serviços são feitos na cidade?', answer: 'Desentupimento de esgoto, pia, ralo, vaso e tanque, limpeza de caixa de gordura, hidrojateamento, caça vazamentos e reparos hidráulicos como troca de torneira e registro, conforme avaliação do caso.' },
+      { question: 'Atendem condomínios e empresas na cidade?', answer: 'Sim, mediante consulta de disponibilidade e agendamento, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de condomínios e comércios.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em São José dos Pinhais e o problema. A disponibilidade e o valor são confirmados antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Cidade: São José dos Pinhais', href: '/cidade/sao-jose-dos-pinhais' },
+      { label: 'Cidades da Região Metropolitana', href: '/cidades' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
     ],
   },
 ];
