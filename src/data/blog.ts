@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -2186,6 +2186,185 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
       { label: 'Desentupidora em Colombo', href: '/blog/desentupidora-em-colombo' },
+      { label: 'Cidades da Região Metropolitana', href: '/cidades' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-no-uberaba',
+    title: 'Encanador no Uberaba em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Uberaba em Curitiba',
+    description: 'Pia entupida, vazamento, torneira pingando ou descarga com defeito no Uberaba? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-21',
+    image: encanadorUberabaImage,
+    imageAlt: 'Encanador da Água Fácil desentupindo pia de cozinha com máquina elétrica em casa no Uberaba, em Curitiba',
+    intro: [
+      'O Uberaba é um dos maiores bairros da zona leste de Curitiba, vizinho no Cajuru, no Jardim das Américas, no Guabirotuba e no Hauer, com casas, prédios, comércios e galpões. Quando a pia da cozinha não desce, o sifão vaza ou a descarga dispara, o morador precisa de um encanador que atenda a região e resolva na primeira visita.',
+      'A Água Fácil Desentupidora atende o Uberaba saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Uberaba',
+        paragraphs: [
+          'Nos imóveis do bairro, os chamados mais comuns envolvem entupimento de pia de cozinha e de banheiro, vazamento em sifão e flexível, torneira pingando sem parar e descarga que corre direto. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente',
+          'Caixa acoplada vazando ou enchendo sem parar',
+          'Caça vazamentos e reparo pontual de tubulação',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Uberaba e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Água que desce devagar, borbulhar no ralo quando outro ponto é usado, mau cheiro voltando pelo ralo e mancha de umidade que cresce na parede são sinais de obstrução ou vazamento em andamento. Esperar costuma transformar um desentupimento simples em retorno de esgoto ou dano em piso e móvel.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Uberaba',
+        paragraphs: [
+          'Do Uberaba, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Cajuru, no Jardim das Américas, no Guabirotuba e no Hauer, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Uberaba.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Uberaba?', answer: 'Sim, todo o bairro e a região, incluindo Cajuru, Jardim das Américas, Guabirotuba e Hauer. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem pia de cozinha sem quebrar nada?', answer: 'Sim. O desentupimento é mecânico, com máquina elétrica por dentro da tubulação, a partir do ralo da pia. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem em horário de urgência?', answer: 'O atendimento regular é de segunda a sábado. Para urgências, há plantões sob consulta — chame no WhatsApp (41) 98517-1966 e informe a situação.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Uberaba e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Cajuru', href: '/blog/desentupidora-no-cajuru' },
+      { label: 'Desentupidora no Hauer', href: '/blog/desentupidora-no-hauer' },
+      { label: 'Desentupidora em Fazenda Rio Grande', href: '/blog/desentupidora-em-fazenda-rio-grande' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-cajuru',
+    title: 'Desentupidora no Cajuru em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Cajuru em Curitiba',
+    description: 'Esgoto voltando, caixa de inspeção cheia ou ralo entupido no Cajuru? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-21',
+    image: desentupidoraCajuruImage,
+    imageAlt: 'Técnico da Água Fácil fazendo hidrojateamento em caixa de inspeção de esgoto em frente a casa no Cajuru, em Curitiba',
+    intro: [
+      'O Cajuru é um bairro populoso da zona leste de Curitiba, vizinho no Uberaba, no Capão da Imbuia, no Tarumã, no Jardim das Américas e no Guabirotuba, com casas, conjuntos habitacionais, comércios e escolas. Os problemas mais comuns são caixa de inspeção cheia, esgoto voltando pelo ralo e tubulação obstruída por gordura, areia e raízes.',
+      'A Água Fácil Desentupidora atende o Cajuru saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Cajuru',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. O diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, prédios, comércios e escolas do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água do imóvel até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Cajuru.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Cajuru?', answer: 'Sim, todo o bairro e a região, incluindo Uberaba, Capão da Imbuia, Tarumã e Jardim das Américas. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem condomínios e comércios no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios, escolas e condomínios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Cajuru e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Uberaba', href: '/blog/encanador-no-uberaba' },
+      { label: 'Desentupidora no Hauer', href: '/blog/desentupidora-no-hauer' },
+      { label: 'Desentupidora em Fazenda Rio Grande', href: '/blog/desentupidora-em-fazenda-rio-grande' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-em-fazenda-rio-grande',
+    title: 'Desentupidora em Fazenda Rio Grande | Água Fácil Desentupidora',
+    h1: 'Desentupidora em Fazenda Rio Grande',
+    description: 'Desentupimento, hidrojateamento e encanador em Fazenda Rio Grande com atendimento da Água Fácil, sede em Curitiba. Consulte disponibilidade: WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-21',
+    image: desentupidoraFazendaRioGrandeImage,
+    imageAlt: 'Técnico da Água Fácil chegando com máquina desentupidora em casa em Fazenda Rio Grande, na Região Metropolitana de Curitiba',
+    intro: [
+      'Fazenda Rio Grande é um dos municípios que mais crescem na Região Metropolitana de Curitiba, com bairros residenciais novos, condomínios, comércios e galpões. Quem mora na cidade e enfrenta pia entupida, esgoto voltando ou vazamento costuma procurar uma desentupidora com estrutura completa, e não uma solução improvisada.',
+      'A Água Fácil Desentupidora atende Fazenda Rio Grande mediante consulta de disponibilidade, saindo da sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba. O atendimento usa desentupimento mecânico com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências. Não há filial na cidade: o deslocamento é confirmado no orçamento, sem taxa oculta.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços atendidos em Fazenda Rio Grande',
+        paragraphs: [
+          'A mesma estrutura que atende Curitiba é deslocada para Fazenda Rio Grande: diagnóstico no local, equipamento adequado ao diâmetro da tubulação e procedimento informado antes do serviço. Os chamados mais comuns na cidade envolvem esgoto, caixa de gordura e pias de cozinha em casas, comércios e condomínios.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto, pia, ralo, vaso e tanque',
+          'Limpeza de caixa de gordura e caixa de inspeção',
+          'Hidrojateamento de rede externa',
+          'Caça vazamentos e reparos hidráulicos',
+          'Troca de torneira, registro e válvula de descarga',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento na cidade',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Fazenda Rio Grande e o problema — uma foto ou vídeo curto ajuda a equipe a separar o equipamento certo e confirmar a disponibilidade do deslocamento.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Bairros e regiões da cidade no raio de atendimento',
+        paragraphs: [
+          'O atendimento alcança, mediante consulta, regiões como Eucaliptos, Gralha Azul, Iguaçu, Nações, Pioneiros, Santa Terezinha, Estados e Jardim Veneza, além de condomínios e áreas comerciais. Se o seu bairro não estiver na lista, consulte pelo WhatsApp: a disponibilidade é confirmada caso a caso, sem promessa automática.',
+          'Para quem está em Curitiba, o atendimento segue nos 75 bairros oficiais da capital, com a mesma equipe e os mesmos equipamentos.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não vale esperar',
+        paragraphs: [
+          'Água retornando pelo ralo do banheiro, borbulhas no vaso ao usar a pia e cheiro forte de esgoto dentro de casa indicam obstrução na rede principal, não só no ponto visível. Nesses casos, desentupir apenas a pia resolve por poucos dias.',
+          'Evite soda cáustica e produtos corrosivos: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Se houver vazamento ativo, feche o registro geral do imóvel até a chegada da equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil tem filial em Fazenda Rio Grande?', answer: 'Não. A sede fica na Rua Luiz Maltaca, 36, na CIC, em Curitiba. Fazenda Rio Grande é atendida mediante consulta de disponibilidade, com o deslocamento confirmado no orçamento, sem taxa oculta.' },
+      { question: 'Quais serviços são feitos na cidade?', answer: 'Desentupimento de esgoto, pia, ralo, vaso e tanque, limpeza de caixa de gordura, hidrojateamento, caça vazamentos e reparos hidráulicos como troca de torneira e registro, conforme avaliação do caso.' },
+      { question: 'Atendem condomínios e comércios na cidade?', answer: 'Sim, mediante consulta de disponibilidade e agendamento, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de condomínios e comércios.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Fazenda Rio Grande e o problema. A disponibilidade e o valor são confirmados antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Desentupidora em Araucária', href: '/blog/desentupidora-em-araucaria' },
       { label: 'Cidades da Região Metropolitana', href: '/cidades' },
       { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
     ],
