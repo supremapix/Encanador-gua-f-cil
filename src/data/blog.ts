@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage, encanadorCapaoDaImbuiaImage, desentupidoraTarumaImage, desentupidoraQuatroBarrasImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -2365,6 +2365,185 @@ export const BLOG_POSTS: BlogPost[] = [
     related: [
       { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
       { label: 'Desentupidora em Araucária', href: '/blog/desentupidora-em-araucaria' },
+      { label: 'Cidades da Região Metropolitana', href: '/cidades' },
+      { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'encanador-no-capao-da-imbuia',
+    title: 'Encanador no Capão da Imbuia em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Capão da Imbuia em Curitiba',
+    description: 'Pia entupida, vazamento, torneira pingando ou descarga com defeito no Capão da Imbuia? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-22',
+    image: encanadorCapaoDaImbuiaImage,
+    imageAlt: 'Encanador da Água Fácil reparando tubulação em casa no Capão da Imbuia, em Curitiba',
+    intro: [
+      'O Capão da Imbuia é um bairro tradicional da zona leste de Curitiba, vizinho no Cajuru, no Tarumã, no Jardim das Américas e no Uberaba, com casas, prédios, comércios e o Bosque Capão da Imbuia como referência. Quando a pia da cozinha não desce, o sifão vaza ou a descarga dispara, o morador precisa de um encanador que atenda a região e resolva na primeira visita.',
+      'A Água Fácil Desentupidora atende o Capão da Imbuia saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Capão da Imbuia',
+        paragraphs: [
+          'Nos imóveis do bairro, os chamados mais comuns envolvem entupimento de pia de cozinha e de banheiro, vazamento em sifão e flexível, torneira pingando sem parar e descarga que corre direto. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente',
+          'Caixa acoplada vazando ou enchendo sem parar',
+          'Caça vazamentos e reparo pontual de tubulação',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Capão da Imbuia e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Água que desce devagar, borbulhar no ralo quando outro ponto é usado, mau cheiro voltando pelo ralo e mancha de umidade que cresce na parede são sinais de obstrução ou vazamento em andamento. Esperar costuma transformar um desentupimento simples em retorno de esgoto ou dano em piso e móvel.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Capão da Imbuia',
+        paragraphs: [
+          'Do Capão da Imbuia, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Cajuru, no Tarumã, no Jardim das Américas e no Uberaba, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Capão da Imbuia.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Capão da Imbuia?', answer: 'Sim, todo o bairro e a região, incluindo Cajuru, Tarumã, Jardim das Américas e Uberaba. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem pia de cozinha sem quebrar nada?', answer: 'Sim. O desentupimento é mecânico, com máquina elétrica por dentro da tubulação, a partir do ralo da pia. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem em horário de urgência?', answer: 'O atendimento regular é de segunda a sábado. Para urgências, há plantões sob consulta — chame no WhatsApp (41) 98517-1966 e informe a situação.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Capão da Imbuia e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Tarumã', href: '/blog/desentupidora-no-taruma' },
+      { label: 'Desentupidora no Cajuru', href: '/blog/desentupidora-no-cajuru' },
+      { label: 'Encanador no Uberaba', href: '/blog/encanador-no-uberaba' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-taruma',
+    title: 'Desentupidora no Tarumã em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Tarumã em Curitiba',
+    description: 'Esgoto voltando, caixa de inspeção cheia ou ralo entupido no Tarumã? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-22',
+    image: desentupidoraTarumaImage,
+    imageAlt: 'Técnico da Água Fácil fazendo hidrojateamento em caixa de inspeção de esgoto em frente a casa no Tarumã, em Curitiba',
+    intro: [
+      'O Tarumã é um bairro da zona leste de Curitiba, vizinho no Capão da Imbuia, no Cajuru, no Bairro Alto e no Atuba, conhecido pelo Jockey Club e por ruas residenciais com casas, condomínios e comércios. Os problemas mais comuns são caixa de inspeção cheia, esgoto voltando pelo ralo e tubulação obstruída por gordura, areia e raízes.',
+      'A Água Fácil Desentupidora atende o Tarumã saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Tarumã',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. O diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, prédios, comércios e condomínios do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água do imóvel até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Tarumã.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Tarumã?', answer: 'Sim, todo o bairro e a região, incluindo Capão da Imbuia, Cajuru, Bairro Alto e Atuba. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem condomínios e comércios no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios e condomínios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Tarumã e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Capão da Imbuia', href: '/blog/encanador-no-capao-da-imbuia' },
+      { label: 'Desentupidora no Cajuru', href: '/blog/desentupidora-no-cajuru' },
+      { label: 'Desentupidora em Quatro Barras', href: '/blog/desentupidora-em-quatro-barras' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-em-quatro-barras',
+    title: 'Desentupidora em Quatro Barras | Água Fácil Desentupidora',
+    h1: 'Desentupidora em Quatro Barras',
+    description: 'Desentupimento, hidrojateamento e encanador em Quatro Barras com atendimento da Água Fácil, sede em Curitiba. Consulte disponibilidade: WhatsApp (41) 98517-1966.',
+    category: 'Outras pessoas pesquisaram',
+    date: '2026-12-22',
+    image: desentupidoraQuatroBarrasImage,
+    imageAlt: 'Técnico da Água Fácil chegando com máquina desentupidora em casa em Quatro Barras, na Região Metropolitana de Curitiba',
+    intro: [
+      'Quatro Barras é um município da Região Metropolitana de Curitiba, na rota da Estrada da Graciosa, com bairros residenciais, condomínios, comércios e indústrias. Quem mora na cidade e enfrenta pia entupida, esgoto voltando ou vazamento costuma procurar uma desentupidora com estrutura completa, e não uma solução improvisada.',
+      'A Água Fácil Desentupidora atende Quatro Barras mediante consulta de disponibilidade, saindo da sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba. O atendimento usa desentupimento mecânico com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências. Não há filial na cidade: o deslocamento é confirmado no orçamento, sem taxa oculta.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços atendidos em Quatro Barras',
+        paragraphs: [
+          'A mesma estrutura que atende Curitiba é deslocada para Quatro Barras: diagnóstico no local, equipamento adequado ao diâmetro da tubulação e procedimento informado antes do serviço. Os chamados mais comuns na cidade envolvem esgoto, caixa de gordura e pias de cozinha em casas, comércios e condomínios.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto, pia, ralo, vaso e tanque',
+          'Limpeza de caixa de gordura e caixa de inspeção',
+          'Hidrojateamento de rede externa',
+          'Caça vazamentos e reparos hidráulicos',
+          'Troca de torneira, registro e válvula de descarga',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento na cidade',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Quatro Barras e o problema — uma foto ou vídeo curto ajuda a equipe a separar o equipamento certo e confirmar a disponibilidade do deslocamento.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Bairros e regiões da cidade no raio de atendimento',
+        paragraphs: [
+          'O atendimento alcança, mediante consulta, regiões como Centro, Jardim Menino Deus, Borda do Campo, Itapira, Palmitalzinho, Santa Luzia e Monte Alegre, além de condomínios e áreas comerciais e industriais. Se o seu bairro não estiver na lista, consulte pelo WhatsApp: a disponibilidade é confirmada caso a caso, sem promessa automática.',
+          'Para quem está em Curitiba, o atendimento segue nos 75 bairros oficiais da capital, com a mesma equipe e os mesmos equipamentos.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não vale esperar',
+        paragraphs: [
+          'Água retornando pelo ralo do banheiro, borbulhas no vaso ao usar a pia e cheiro forte de esgoto dentro de casa indicam obstrução na rede principal, não só no ponto visível. Nesses casos, desentupir apenas a pia resolve por poucos dias.',
+          'Evite soda cáustica e produtos corrosivos: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Se houver vazamento ativo, feche o registro geral do imóvel até a chegada da equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil tem filial em Quatro Barras?', answer: 'Não. A sede fica na Rua Luiz Maltaca, 36, na CIC, em Curitiba. Quatro Barras é atendida mediante consulta de disponibilidade, com o deslocamento confirmado no orçamento, sem taxa oculta.' },
+      { question: 'Quais serviços são feitos na cidade?', answer: 'Desentupimento de esgoto, pia, ralo, vaso e tanque, limpeza de caixa de gordura, hidrojateamento, caça vazamentos e reparos hidráulicos como troca de torneira e registro, conforme avaliação do caso.' },
+      { question: 'Atendem condomínios e comércios na cidade?', answer: 'Sim, mediante consulta de disponibilidade e agendamento, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de condomínios e comércios.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Quatro Barras e o problema. A disponibilidade e o valor são confirmados antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+      { label: 'Desentupidora no Tarumã', href: '/blog/desentupidora-no-taruma' },
       { label: 'Cidades da Região Metropolitana', href: '/cidades' },
       { label: 'Desentupidora perto de mim em Curitiba', href: '/blog/desentupidora-perto-de-mim-em-curitiba' },
     ],
