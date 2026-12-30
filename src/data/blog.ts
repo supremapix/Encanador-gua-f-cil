@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage, encanadorCapaoDaImbuiaImage, desentupidoraTarumaImage, desentupidoraQuatroBarrasImage, encanadorBairroAltoImage, desentupidoraAtubaImage, desentupidoraCampinaGrandeDoSulImage, encanadorJardimSocialImage, desentupidoraBacacheriImage, desentupidoraAlmiranteTamandareImage, encanadorBoaVistaImage, desentupidoraTinguiImage, desentupidoraRioBrancoDoSulImage, encanadorSaoLourencoImage, desentupidoraSantaCandidaImage, desentupidoraItaperucuImage, encanadorAbranchesImage, desentupidoraBarreirinhaImage, desentupidoraCerroAzulImage, encanadorPilarzinhoImage, desentupidoraVistaAlegreImage, desentupidoraAdrianopolisImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage, encanadorCapaoDaImbuiaImage, desentupidoraTarumaImage, desentupidoraQuatroBarrasImage, encanadorBairroAltoImage, desentupidoraAtubaImage, desentupidoraCampinaGrandeDoSulImage, encanadorJardimSocialImage, desentupidoraBacacheriImage, desentupidoraAlmiranteTamandareImage, encanadorBoaVistaImage, desentupidoraTinguiImage, desentupidoraRioBrancoDoSulImage, encanadorSaoLourencoImage, desentupidoraSantaCandidaImage, desentupidoraItaperucuImage, encanadorAbranchesImage, desentupidoraBarreirinhaImage, desentupidoraCerroAzulImage, encanadorPilarzinhoImage, desentupidoraVistaAlegreImage, desentupidoraAdrianopolisImage, encanadorSantaFelicidadeImage, desentupidoraSantoInacioImage, desentupidoraTunasDoParanaImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -3655,6 +3655,191 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Desentupidora em Cerro Azul', href: '/blog/desentupidora-em-cerro-azul' },
       { label: 'Desentupidora em Rio Branco do Sul', href: '/blog/desentupidora-em-rio-branco-do-sul' },
       { label: 'Desentupidora em Itaperuçu', href: '/blog/desentupidora-em-itaperucu' },
+      { label: 'Cidades da Região Metropolitana', href: '/cidades' },
+    ],
+  },
+  {
+    slug: 'encanador-no-santa-felicidade',
+    title: 'Encanador no Santa Felicidade em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Santa Felicidade em Curitiba',
+    description: 'Vazamento, pia entupida, torneira pingando ou descarga com defeito no Santa Felicidade? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-29',
+    image: encanadorSantaFelicidadeImage,
+    imageAlt: 'Encanador da Água Fácil reparando tubulação e sifão sob a pia da cozinha em residência no Santa Felicidade, em Curitiba',
+    intro: [
+      'O Santa Felicidade é um dos bairros mais tradicionais de Curitiba, vizinho no Santo Inácio, no Vista Alegre e no Pilarzinho, conhecido pelos restaurantes italianos da Avenida Manoel Ribas, pelas vinícolas e por ruas de casas, sobrados, condomínios e comércios movimentados. Em imóveis assim, os chamados mais comuns são vazamento em tubulação, sifão vazando, torneira pingando e descarga que não para de correr.',
+      'A Água Fácil Desentupidora atende o Santa Felicidade saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial). A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Santa Felicidade',
+        paragraphs: [
+          'Nos imóveis do bairro — casas, restaurantes, cantinas e comércios da região gastronômica —, os chamados mais frequentes envolvem vazamento em tubulação embutida ou aparente, sifão e flexível vazando, torneira pingando, descarga que corre direto e pia de cozinha ou de banheiro que não desce. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Caça vazamentos e reparo pontual de tubulação',
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente ou embutida',
+          'Caixa acoplada vazando ou enchendo sem parar',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Santa Felicidade e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Conta de água subindo sem explicação, mancha de umidade que cresce na parede, pintura estufando, água que desce devagar e mau cheiro voltando pelo ralo são sinais de vazamento ou obstrução em andamento. Esperar costuma transformar um reparo pontual em dano em piso, rodapé e armário — em restaurante, pode significar cozinha parada em dia de movimento.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Santa Felicidade',
+        paragraphs: [
+          'Do Santa Felicidade, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Santo Inácio, no Vista Alegre e no Pilarzinho, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Santa Felicidade.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Santa Felicidade?', answer: 'Sim, todo o bairro e a região, incluindo Santo Inácio, Vista Alegre e Pilarzinho. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Vocês encontram vazamento sem quebrar a casa toda?', answer: 'Sim. O caça vazamentos localiza o ponto do problema antes de qualquer abertura, e a quebra, quando necessária, é pontual e informada antes. O reparo só começa após a avaliação no local.' },
+      { question: 'Atendem restaurantes e comércios no bairro?', answer: 'Sim, incluindo desentupimento de pia e rede de esgoto e limpeza de caixa de gordura de restaurantes e comércios, com possibilidade de agendar fora do horário de movimento, mediante consulta.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Santa Felicidade e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora no Santo Inácio', href: '/blog/desentupidora-no-santo-inacio' },
+      { label: 'Desentupidora no Vista Alegre', href: '/blog/desentupidora-no-vista-alegre' },
+      { label: 'Encanador no Pilarzinho', href: '/blog/encanador-no-pilarzinho' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-santo-inacio',
+    title: 'Desentupidora no Santo Inácio em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Santo Inácio em Curitiba',
+    description: 'Esgoto voltando, ralo entupido ou caixa de inspeção cheia no Santo Inácio? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-29',
+    image: desentupidoraSantoInacioImage,
+    imageAlt: 'Técnico da Água Fácil desentupindo caixa de inspeção com máquina elétrica em rua residencial no Santo Inácio, em Curitiba',
+    intro: [
+      'O Santo Inácio é um bairro residencial de Curitiba, vizinho no Santa Felicidade, no Vista Alegre e no Orleans, com ruas de casas, sobrados e condomínios próximos ao Parque Barigui. Os problemas mais comuns são ralo entupido, esgoto voltando, caixa de inspeção cheia e tubulação obstruída por gordura, areia e raízes.',
+      'A Água Fácil Desentupidora atende o Santo Inácio saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Santo Inácio',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar pelo ralo, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. O diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, prédios, comércios e condomínios do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água do imóvel até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Santo Inácio.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Santo Inácio',
+        paragraphs: [
+          'Do Santo Inácio, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Santa Felicidade, no Vista Alegre e no Orleans, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Santo Inácio?', answer: 'Sim, todo o bairro e a região, incluindo Santa Felicidade, Vista Alegre e Orleans. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem condomínios e comércios no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios e condomínios, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Santo Inácio e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Santa Felicidade', href: '/blog/encanador-no-santa-felicidade' },
+      { label: 'Desentupidora no Vista Alegre', href: '/blog/desentupidora-no-vista-alegre' },
+      { label: 'Hidrojateamento em Curitiba', href: '/blog/hidrojateamento-em-curitiba' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-em-tunas-do-parana',
+    title: 'Desentupidora em Tunas do Paraná | Água Fácil Desentupidora',
+    h1: 'Desentupidora em Tunas do Paraná',
+    description: 'Desentupimento, hidrojateamento e encanador em Tunas do Paraná com atendimento da Água Fácil, sede em Curitiba. Consulte disponibilidade: WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2026-12-29',
+    image: desentupidoraTunasDoParanaImage,
+    imageAlt: 'Equipe da Água Fácil fazendo hidrojateamento em rede de esgoto externa durante atendimento em Tunas do Paraná, na Região Metropolitana de Curitiba',
+    intro: [
+      'Tunas do Paraná é um município da Região Metropolitana de Curitiba, no Vale do Ribeira paranaense, vizinho de Adrianópolis, Cerro Azul e Doutor Ulysses, com o Centro, bairros residenciais, comércios e áreas rurais. Quem mora na cidade e enfrenta pia entupida, esgoto voltando ou vazamento costuma procurar uma desentupidora com estrutura completa, e não uma solução improvisada.',
+      'A Água Fácil Desentupidora atende em Tunas do Paraná mediante consulta de disponibilidade, saindo da sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba. O atendimento usa desentupimento mecânico com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências. Não há filial na cidade: o deslocamento é confirmado no orçamento, sem taxa oculta.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços atendidos em Tunas do Paraná',
+        paragraphs: [
+          'A mesma estrutura que atende Curitiba é deslocada para Tunas do Paraná: diagnóstico no local, equipamento adequado ao diâmetro da tubulação e procedimento informado antes do serviço. Os chamados mais comuns na cidade envolvem esgoto, caixa de gordura e pias de cozinha em casas, comércios e propriedades da região.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto, pia, ralo, vaso e tanque',
+          'Limpeza de caixa de gordura e caixa de inspeção',
+          'Hidrojateamento de rede externa',
+          'Caça vazamentos e reparos hidráulicos',
+          'Troca de torneira, registro e válvula de descarga',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento na cidade',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Tunas do Paraná e o problema — uma foto ou vídeo curto ajuda a equipe a separar o equipamento certo e confirmar a disponibilidade do deslocamento.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Regiões da cidade no raio de atendimento',
+        paragraphs: [
+          'O atendimento alcança, mediante consulta, o Centro e os bairros e regiões ao redor dele, além de condomínios e áreas comerciais da cidade. Se a sua região não estiver no Centro, consulte pelo WhatsApp: a disponibilidade é confirmada caso a caso, sem promessa automática.',
+          'Para quem está em Curitiba, o atendimento segue nos bairros da capital, com a mesma equipe e os mesmos equipamentos.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não vale esperar',
+        paragraphs: [
+          'Água retornando pelo ralo do banheiro, borbulhas no vaso ao usar a pia e cheiro forte de esgoto dentro de casa indicam obstrução na rede principal, não só no ponto visível. Nesses casos, desentupir apenas a pia resolve por poucos dias.',
+          'Evite soda cáustica e produtos corrosivos: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Se houver vazamento ativo, feche o registro geral do imóvel até a chegada da equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil tem filial em Tunas do Paraná?', answer: 'Não. A sede fica na Rua Luiz Maltaca, 36, na CIC, em Curitiba. Tunas do Paraná é atendida mediante consulta de disponibilidade, com o deslocamento confirmado no orçamento, sem taxa oculta.' },
+      { question: 'Quais serviços são feitos na cidade?', answer: 'Desentupimento de esgoto, pia, ralo, vaso e tanque, limpeza de caixa de gordura, hidrojateamento, caça vazamentos e reparos hidráulicos como troca de torneira e registro, conforme avaliação do caso.' },
+      { question: 'Atendem condomínios e comércios na cidade?', answer: 'Sim, mediante consulta de disponibilidade e agendamento, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de condomínios e comércios.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Tunas do Paraná e o problema. A disponibilidade e o valor são confirmados antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora em Adrianópolis', href: '/blog/desentupidora-em-adrianopolis' },
+      { label: 'Desentupidora em Cerro Azul', href: '/blog/desentupidora-em-cerro-azul' },
+      { label: 'Desentupidora em Rio Branco do Sul', href: '/blog/desentupidora-em-rio-branco-do-sul' },
       { label: 'Cidades da Região Metropolitana', href: '/cidades' },
     ],
   },
