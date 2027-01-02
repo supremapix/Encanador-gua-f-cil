@@ -1,4 +1,4 @@
-import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage, encanadorCapaoDaImbuiaImage, desentupidoraTarumaImage, desentupidoraQuatroBarrasImage, encanadorBairroAltoImage, desentupidoraAtubaImage, desentupidoraCampinaGrandeDoSulImage, encanadorJardimSocialImage, desentupidoraBacacheriImage, desentupidoraAlmiranteTamandareImage, encanadorBoaVistaImage, desentupidoraTinguiImage, desentupidoraRioBrancoDoSulImage, encanadorSaoLourencoImage, desentupidoraSantaCandidaImage, desentupidoraItaperucuImage, encanadorAbranchesImage, desentupidoraBarreirinhaImage, desentupidoraCerroAzulImage, encanadorPilarzinhoImage, desentupidoraVistaAlegreImage, desentupidoraAdrianopolisImage, encanadorSantaFelicidadeImage, desentupidoraSantoInacioImage, desentupidoraTunasDoParanaImage, encanadorOrleansImage, desentupidoraSaoBrazImage, desentupidoraBocaiuvaDoSulImage } from './blogImages';
+import { pertoDeMimImage, encanador24hImage, piaCozinhaImage, desentupidora24hImage, encanadorPertoImage, vasoEntupidoImage, caixaGorduraImage, orcamentoImage, raloEntupidoImage, desentupidoraBarataImage, encanadorUrgenteImage, hidrojateamentoImage, esgotoCuritibaImage, encanadorPinheirinhoImage, caixaInspecaoImage, cacaVazamentosImage, encanadorCicImage, desentupidoraSitioCercadoImage, encanadorPortaoImage, desentupidoraBoqueiraoImage, vazamentoDescargaImage, encanadorNovoMundoImage, desentupidoraXaximImage, trocaTorneiraImage, encanadorCapaoRasoImage, desentupidoraHauerImage, desentupidoraSaoJoseImage, encanadorFannyImage, desentupidoraLindoiaImage, desentupidoraPinhaisImage, encanadorParolinImage, desentupidoraGuairaImage, desentupidoraColomboImage, encanadorPradoVelhoImage, desentupidoraAguaVerdeImage, desentupidoraAraucariaImage, encanadorUberabaImage, desentupidoraCajuruImage, desentupidoraFazendaRioGrandeImage, encanadorCapaoDaImbuiaImage, desentupidoraTarumaImage, desentupidoraQuatroBarrasImage, encanadorBairroAltoImage, desentupidoraAtubaImage, desentupidoraCampinaGrandeDoSulImage, encanadorJardimSocialImage, desentupidoraBacacheriImage, desentupidoraAlmiranteTamandareImage, encanadorBoaVistaImage, desentupidoraTinguiImage, desentupidoraRioBrancoDoSulImage, encanadorSaoLourencoImage, desentupidoraSantaCandidaImage, desentupidoraItaperucuImage, encanadorAbranchesImage, desentupidoraBarreirinhaImage, desentupidoraCerroAzulImage, encanadorPilarzinhoImage, desentupidoraVistaAlegreImage, desentupidoraAdrianopolisImage, encanadorSantaFelicidadeImage, desentupidoraSantoInacioImage, desentupidoraTunasDoParanaImage, encanadorOrleansImage, desentupidoraSaoBrazImage, desentupidoraBocaiuvaDoSulImage, encanadorCampoCompridoImage, desentupidoraMossungueImage, desentupidoraCampoLargoImage } from './blogImages';
 
 export interface BlogPost {
   slug: string;
@@ -4025,6 +4025,191 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'Desentupidora em Tunas do Paraná', href: '/blog/desentupidora-em-tunas-do-parana' },
       { label: 'Desentupidora em Cerro Azul', href: '/blog/desentupidora-em-cerro-azul' },
       { label: 'Desentupidora em Rio Branco do Sul', href: '/blog/desentupidora-em-rio-branco-do-sul' },
+      { label: 'Cidades da Região Metropolitana', href: '/cidades' },
+    ],
+  },
+  {
+    slug: 'encanador-no-campo-comprido',
+    title: 'Encanador no Campo Comprido em Curitiba | Água Fácil Desentupidora',
+    h1: 'Encanador no Campo Comprido em Curitiba',
+    description: 'Vazamento, pia entupida, torneira pingando ou descarga com defeito no Campo Comprido? A Água Fácil atende o bairro e toda Curitiba. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2027-01-01',
+    image: encanadorCampoCompridoImage,
+    imageAlt: 'Encanador da Água Fácil reparando sifão e tubulação sob a pia da cozinha em residência no Campo Comprido, em Curitiba',
+    intro: [
+      'O Campo Comprido é um bairro de Curitiba na zona oeste da cidade, vizinho no Orleans, no São Braz, na CIC e no Mossunguê, cortado pela Rua Eduardo Sprada e pela BR-277, a Rodovia do Café, dois dos eixos mais movimentados da região. Entre casas, sobrados, condomínios e comércios ao longo dessas vias, os chamados mais comuns são vazamento em tubulação, sifão vazando, torneira pingando e descarga que não para de correr.',
+      'A Água Fácil Desentupidora atende o Campo Comprido saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), bairro vizinho. A equipe faz reparos hidráulicos e desentupimentos mecânicos com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços de encanador mais pedidos no Campo Comprido',
+        paragraphs: [
+          'Nos imóveis do bairro — casas, sobrados, condomínios e comércios da Rua Eduardo Sprada e do entorno da BR-277 —, os chamados mais frequentes envolvem vazamento em tubulação embutida ou aparente, sifão e flexível vazando, torneira pingando, descarga que corre direto e pia de cozinha ou de banheiro que não desce. O atendimento avalia o ponto do problema antes de trocar qualquer peça, para resolver a causa e não só o sintoma.',
+        ],
+        bullets: [
+          'Caça vazamentos e reparo pontual de tubulação',
+          'Desentupimento de pia, ralo, vaso e tanque',
+          'Troca e reparo de torneira, registro e válvula de descarga',
+          'Vazamento em sifão, flexível e tubulação aparente ou embutida',
+          'Caixa acoplada vazando ou enchendo sem parar',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento no bairro',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194. Informando a rua no Campo Comprido e o problema — uma foto ou vídeo curto ajuda —, a equipe já separa o equipamento provável: máquina elétrica para desentupimento interno, hidrojato para rede externa e peças de reposição para os reparos mais comuns.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Sinais de que é hora de chamar, e não esperar',
+        paragraphs: [
+          'Conta de água subindo sem explicação, mancha de umidade que cresce na parede, pintura estufando, água que desce devagar e mau cheiro voltando pelo ralo são sinais de vazamento ou obstrução em andamento. Esperar costuma transformar um reparo pontual em dano em piso, rodapé e armário.',
+          'Evite jogar soda cáustica ou produtos corrosivos na tubulação: eles não dissolvem gordura solidificada, geram calor, podem danificar tubo antigo e oferecem risco para quem for manusear a rede depois. O desentupimento mecânico, por dentro do tubo, resolve sem agredir a instalação.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Campo Comprido',
+        paragraphs: [
+          'Do Campo Comprido, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Orleans, no São Braz, na CIC e no Mossunguê, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+          'Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Campo Comprido.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Campo Comprido?', answer: 'Sim, todo o bairro e a região, incluindo Orleans, São Braz, CIC e Mossunguê. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Vocês encontram vazamento sem quebrar a casa toda?', answer: 'Sim. O caça vazamentos localiza o ponto do problema antes de qualquer abertura, e a quebra, quando necessária, é pontual e informada antes. O reparo só começa após a avaliação no local.' },
+      { question: 'Atendem comércios na Rua Eduardo Sprada e na BR-277?', answer: 'Sim, incluindo desentupimento de pia e rede de esgoto e limpeza de caixa de gordura de comércios, com possibilidade de agendar fora do horário de movimento, mediante consulta.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Campo Comprido e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Orleans', href: '/blog/encanador-no-orleans' },
+      { label: 'Desentupidora no São Braz', href: '/blog/desentupidora-no-sao-braz' },
+      { label: 'Encanador na CIC', href: '/blog/encanador-na-cic' },
+      { label: 'Encanador em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-no-mossungue',
+    title: 'Desentupidora no Mossunguê em Curitiba | Água Fácil Desentupidora',
+    h1: 'Desentupidora no Mossunguê em Curitiba',
+    description: 'Esgoto voltando, ralo entupido ou caixa de inspeção cheia no Mossunguê? A Água Fácil desentope com máquina e hidrojato no bairro. WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2027-01-01',
+    image: desentupidoraMossungueImage,
+    imageAlt: 'Técnico da Água Fácil desentupindo caixa de inspeção com máquina elétrica em residência no Mossunguê, em Curitiba',
+    intro: [
+      'O Mossunguê é um bairro de Curitiba na zona oeste da cidade, vizinho no Campo Comprido, no Santo Inácio, no Orleans e na região do Ecoville, com eixo na Rua Professor Pedro Viriato Parigot de Souza, que concentra prédios, condomínios e comércios da região. Em suas ruas de casas, sobrados e edifícios, os problemas mais comuns são ralo entupido, esgoto voltando, caixa de inspeção cheia e tubulação obstruída por gordura, areia e raízes.',
+      'A Água Fácil Desentupidora atende o Mossunguê saindo da sede na Rua Luiz Maltaca, 36, na CIC (Cidade Industrial), com desentupimento mecânico por máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão para redes externas, de segunda a sábado, com plantões sob consulta para urgências.',
+    ],
+    sections: [
+      {
+        heading: 'Problemas mais atendidos no Mossunguê',
+        paragraphs: [
+          'A equipe é chamada no bairro principalmente quando o esgoto começa a voltar pelo ralo, quando a caixa de gordura ou de inspeção transborda e quando o ralo da área externa não dá conta da água da chuva. Nos prédios e condomínios da Rua Professor Pedro Viriato Parigot de Souza e do Ecoville, o diagnóstico no local define se basta a máquina elétrica ou se o caso pede hidrojato.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto e ramal externo',
+          'Limpeza e desobstrução de caixa de inspeção e caixa de gordura',
+          'Hidrojateamento de rede externa obstruída',
+          'Desentupimento de ralo, pia, vaso e tanque',
+          'Atendimento a casas, prédios, comércios e condomínios do bairro',
+        ],
+      },
+      {
+        heading: 'Máquina elétrica ou hidrojato: qual resolve o seu caso',
+        paragraphs: [
+          'Para obstruções internas — pia, vaso, ralo e tanque —, a máquina elétrica com cabo flexível quebra e arrasta o bloqueio por dentro do tubo, sem quebrar piso. Para a rede externa, com gordura incrustada, areia ou raízes, o hidrojateamento usa jato de água em alta pressão que limpa a parede do tubo e restabelece o fluxo.',
+          'Nos dois casos, o técnico informa o procedimento e o valor antes de começar, sem taxa oculta, e o pagamento é feito após a conclusão e a validação no local, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'O que não fazer quando o esgoto volta',
+        paragraphs: [
+          'Evite jogar soda cáustica ou produtos corrosivos na rede: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Também não force com vergalhão ou mangueira comum, que pode empurrar o bloqueio para um trecho pior e mais caro de alcançar.',
+          'Se a caixa de inspeção estiver transbordando, reduza o uso de água do imóvel até a chegada da equipe e mantenha crianças e animais longe do local. Para chamar, use o WhatsApp (41) 98517-1966 ou a central (41) 3345-1194, informando que o atendimento é no Mossunguê.',
+        ],
+      },
+      {
+        heading: 'Atendimento na região a partir do Mossunguê',
+        paragraphs: [
+          'Do Mossunguê, a Água Fácil atende com a mesma estrutura os bairros vizinhos no Campo Comprido, no Santo Inácio e no Orleans, além dos demais bairros de Curitiba e de cidades da Região Metropolitana mediante consulta de disponibilidade.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'Vocês atendem todo o Mossunguê?', answer: 'Sim, todo o bairro e a região, incluindo Campo Comprido, Santo Inácio, Orleans e a região do Ecoville. A equipe sai da sede na Rua Luiz Maltaca, 36, na CIC.' },
+      { question: 'Desentupem esgoto sem quebrar a calçada?', answer: 'Na maioria dos casos, sim. O trabalho é feito por dentro da tubulação, a partir da caixa de inspeção, com máquina elétrica ou hidrojato. Quebra só é cogitada se a avaliação mostrar tubo danificado, e isso é informado antes.' },
+      { question: 'Atendem condomínios e comércios no bairro?', answer: 'Sim, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de comércios e condomínios da Rua Professor Pedro Viriato Parigot de Souza e do entorno, com possibilidade de agendar fora do horário de movimento.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o endereço no Mossunguê e o problema. O valor final é confirmado na avaliação no local, antes do serviço começar, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Encanador no Campo Comprido', href: '/blog/encanador-no-campo-comprido' },
+      { label: 'Desentupidora no Santo Inácio', href: '/blog/desentupidora-no-santo-inacio' },
+      { label: 'Encanador no Santa Felicidade', href: '/blog/encanador-no-santa-felicidade' },
+      { label: 'Desentupidora em Curitiba', href: '/desentupidora-curitiba' },
+    ],
+  },
+  {
+    slug: 'desentupidora-em-campo-largo',
+    title: 'Desentupidora em Campo Largo | Água Fácil Desentupidora',
+    h1: 'Desentupidora em Campo Largo',
+    description: 'Desentupimento, hidrojateamento e encanador em Campo Largo com atendimento da Água Fácil, sede em Curitiba. Consulte disponibilidade: WhatsApp (41) 98517-1966.',
+    category: 'Atendimento local',
+    date: '2027-01-01',
+    image: desentupidoraCampoLargoImage,
+    imageAlt: 'Equipe da Água Fácil com caminhão de desentupimento atendendo rede de esgoto em rua de Campo Largo, na Região Metropolitana de Curitiba',
+    intro: [
+      'Campo Largo é um município da Região Metropolitana de Curitiba, vizinho de Curitiba, Araucária, Balsa Nova e Itaperuçu, com o Centro, bairros residenciais, comércios e áreas rurais. Quem mora na cidade e enfrenta pia entupida, esgoto voltando ou vazamento costuma procurar uma desentupidora com estrutura completa, e não uma solução improvisada.',
+      'A Água Fácil Desentupidora atende em Campo Largo mediante consulta de disponibilidade, saindo da sede na Rua Luiz Maltaca, 36, na CIC, em Curitiba. O atendimento usa desentupimento mecânico com máquinas elétricas industriais K-50 e K-500 e hidrojateamento de alta pressão quando o caso pede, de segunda a sábado, com plantões sob consulta para urgências. Não há filial na cidade: o deslocamento é confirmado no orçamento, sem taxa oculta.',
+    ],
+    sections: [
+      {
+        heading: 'Serviços atendidos em Campo Largo',
+        paragraphs: [
+          'A mesma estrutura que atende Curitiba é deslocada para Campo Largo: diagnóstico no local, equipamento adequado ao diâmetro da tubulação e procedimento informado antes do serviço. Os chamados mais comuns na cidade envolvem esgoto, caixa de gordura e pias de cozinha em casas, comércios e propriedades da região.',
+        ],
+        bullets: [
+          'Desentupimento de esgoto, pia, ralo, vaso e tanque',
+          'Limpeza de caixa de gordura e caixa de inspeção',
+          'Hidrojateamento de rede externa',
+          'Caça vazamentos e reparos hidráulicos',
+          'Troca de torneira, registro e válvula de descarga',
+        ],
+      },
+      {
+        heading: 'Como funciona o atendimento na cidade',
+        paragraphs: [
+          'O chamado começa pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Campo Largo e o problema — uma foto ou vídeo curto ajuda a equipe a separar o equipamento certo e confirmar a disponibilidade do deslocamento.',
+          'No local, o técnico confirma o diagnóstico, informa o procedimento e o valor antes de começar, sem taxa oculta. O pagamento é feito após a conclusão e a validação do serviço, por PIX, cartão de débito ou crédito.',
+        ],
+      },
+      {
+        heading: 'Regiões da cidade no raio de atendimento',
+        paragraphs: [
+          'O atendimento alcança, mediante consulta, o Centro e os bairros e regiões ao redor dele, além de condomínios e áreas comerciais da cidade. Se a sua região não estiver no Centro, consulte pelo WhatsApp: a disponibilidade é confirmada caso a caso, sem promessa automática.',
+          'Para quem está em Curitiba, o atendimento segue nos bairros da capital, com a mesma equipe e os mesmos equipamentos.',
+        ],
+      },
+      {
+        heading: 'Sinais de que não vale esperar',
+        paragraphs: [
+          'Água retornando pelo ralo do banheiro, borbulhas no vaso ao usar a pia e cheiro forte de esgoto dentro de casa indicam obstrução na rede principal, não só no ponto visível. Nesses casos, desentupir apenas a pia resolve por poucos dias.',
+          'Evite soda cáustica e produtos corrosivos: eles não dissolvem gordura solidificada, podem danificar tubulação antiga e oferecem risco para quem for manusear a rede depois. Se houver vazamento ativo, feche o registro geral do imóvel até a chegada da equipe.',
+        ],
+      },
+    ],
+    faq: [
+      { question: 'A Água Fácil tem filial em Campo Largo?', answer: 'Não. A sede fica na Rua Luiz Maltaca, 36, na CIC, em Curitiba. Campo Largo é atendida mediante consulta de disponibilidade, com o deslocamento confirmado no orçamento, sem taxa oculta.' },
+      { question: 'Quais serviços são feitos na cidade?', answer: 'Desentupimento de esgoto, pia, ralo, vaso e tanque, limpeza de caixa de gordura, hidrojateamento, caça vazamentos e reparos hidráulicos como troca de torneira e registro, conforme avaliação do caso.' },
+      { question: 'Atendem condomínios e comércios na cidade?', answer: 'Sim, mediante consulta de disponibilidade e agendamento, incluindo limpeza de caixa de gordura e desentupimento de rede de esgoto de condomínios e comércios.' },
+      { question: 'Como peço o orçamento?', answer: 'Pelo WhatsApp (41) 98517-1966 ou pela central (41) 3345-1194, informando o bairro em Campo Largo e o problema. A disponibilidade e o valor são confirmados antes do serviço, sem taxa oculta.' },
+    ],
+    related: [
+      { label: 'Desentupidora em Araucária', href: '/blog/desentupidora-em-araucaria' },
+      { label: 'Desentupidora em São José dos Pinhais', href: '/blog/desentupidora-em-sao-jose-dos-pinhais' },
+      { label: 'Desentupidora em Colombo', href: '/blog/desentupidora-em-colombo' },
       { label: 'Cidades da Região Metropolitana', href: '/cidades' },
     ],
   },
